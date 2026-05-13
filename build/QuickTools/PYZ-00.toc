@@ -1,0 +1,3662 @@
+('C:\\Users\\ROYAL  COMPUTERS\\Desktop\\Quick '
+ 'Tools\\build\\QuickTools\\PYZ-00.pyz',
+ [('PIL',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\__init__.py',
+   'PYMODULE'),
+  ('PIL.AvifImagePlugin',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\AvifImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.BlpImagePlugin',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\BlpImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.BmpImagePlugin',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\BmpImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.BufrStubImagePlugin',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\BufrStubImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.CurImagePlugin',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\CurImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.DcxImagePlugin',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\DcxImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.DdsImagePlugin',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\DdsImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.EpsImagePlugin',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\EpsImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.ExifTags',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\ExifTags.py',
+   'PYMODULE'),
+  ('PIL.FitsImagePlugin',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\FitsImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.FliImagePlugin',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\FliImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.FpxImagePlugin',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\FpxImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.FtexImagePlugin',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\FtexImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.GbrImagePlugin',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\GbrImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.GifImagePlugin',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\GifImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.GimpGradientFile',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\GimpGradientFile.py',
+   'PYMODULE'),
+  ('PIL.GimpPaletteFile',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\GimpPaletteFile.py',
+   'PYMODULE'),
+  ('PIL.GribStubImagePlugin',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\GribStubImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.Hdf5StubImagePlugin',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\Hdf5StubImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.IcnsImagePlugin',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\IcnsImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.IcoImagePlugin',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\IcoImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.ImImagePlugin',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\ImImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.Image',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\Image.py',
+   'PYMODULE'),
+  ('PIL.ImageChops',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\ImageChops.py',
+   'PYMODULE'),
+  ('PIL.ImageCms',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\ImageCms.py',
+   'PYMODULE'),
+  ('PIL.ImageColor',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\ImageColor.py',
+   'PYMODULE'),
+  ('PIL.ImageFile',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\ImageFile.py',
+   'PYMODULE'),
+  ('PIL.ImageFilter',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\ImageFilter.py',
+   'PYMODULE'),
+  ('PIL.ImageFont',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\ImageFont.py',
+   'PYMODULE'),
+  ('PIL.ImageMath',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\ImageMath.py',
+   'PYMODULE'),
+  ('PIL.ImageMode',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\ImageMode.py',
+   'PYMODULE'),
+  ('PIL.ImageOps',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\ImageOps.py',
+   'PYMODULE'),
+  ('PIL.ImagePalette',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\ImagePalette.py',
+   'PYMODULE'),
+  ('PIL.ImageQt',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\ImageQt.py',
+   'PYMODULE'),
+  ('PIL.ImageSequence',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\ImageSequence.py',
+   'PYMODULE'),
+  ('PIL.ImageShow',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\ImageShow.py',
+   'PYMODULE'),
+  ('PIL.ImageTk',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\ImageTk.py',
+   'PYMODULE'),
+  ('PIL.ImageWin',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\ImageWin.py',
+   'PYMODULE'),
+  ('PIL.ImtImagePlugin',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\ImtImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.IptcImagePlugin',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\IptcImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.Jpeg2KImagePlugin',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\Jpeg2KImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.JpegImagePlugin',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\JpegImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.JpegPresets',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\JpegPresets.py',
+   'PYMODULE'),
+  ('PIL.McIdasImagePlugin',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\McIdasImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.MicImagePlugin',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\MicImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.MpegImagePlugin',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\MpegImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.MpoImagePlugin',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\MpoImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.MspImagePlugin',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\MspImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.PaletteFile',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\PaletteFile.py',
+   'PYMODULE'),
+  ('PIL.PalmImagePlugin',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\PalmImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.PcdImagePlugin',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\PcdImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.PcxImagePlugin',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\PcxImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.PdfImagePlugin',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\PdfImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.PdfParser',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\PdfParser.py',
+   'PYMODULE'),
+  ('PIL.PixarImagePlugin',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\PixarImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.PngImagePlugin',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\PngImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.PpmImagePlugin',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\PpmImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.PsdImagePlugin',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\PsdImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.QoiImagePlugin',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\QoiImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.SgiImagePlugin',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\SgiImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.SpiderImagePlugin',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\SpiderImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.SunImagePlugin',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\SunImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.TgaImagePlugin',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\TgaImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.TiffImagePlugin',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\TiffImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.TiffTags',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\TiffTags.py',
+   'PYMODULE'),
+  ('PIL.WebPImagePlugin',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\WebPImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.WmfImagePlugin',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\WmfImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.XVThumbImagePlugin',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\XVThumbImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.XbmImagePlugin',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\XbmImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.XpmImagePlugin',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\XpmImagePlugin.py',
+   'PYMODULE'),
+  ('PIL._binary',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\_binary.py',
+   'PYMODULE'),
+  ('PIL._deprecate',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\_deprecate.py',
+   'PYMODULE'),
+  ('PIL._typing',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\_typing.py',
+   'PYMODULE'),
+  ('PIL._util',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\_util.py',
+   'PYMODULE'),
+  ('PIL._version',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\_version.py',
+   'PYMODULE'),
+  ('PIL.features',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\PIL\\features.py',
+   'PYMODULE'),
+  ('__future__', 'C:\\Python314\\Lib\\__future__.py', 'PYMODULE'),
+  ('_aix_support', 'C:\\Python314\\Lib\\_aix_support.py', 'PYMODULE'),
+  ('_ast_unparse', 'C:\\Python314\\Lib\\_ast_unparse.py', 'PYMODULE'),
+  ('_colorize', 'C:\\Python314\\Lib\\_colorize.py', 'PYMODULE'),
+  ('_compat_pickle', 'C:\\Python314\\Lib\\_compat_pickle.py', 'PYMODULE'),
+  ('_ios_support', 'C:\\Python314\\Lib\\_ios_support.py', 'PYMODULE'),
+  ('_opcode_metadata', 'C:\\Python314\\Lib\\_opcode_metadata.py', 'PYMODULE'),
+  ('_py_abc', 'C:\\Python314\\Lib\\_py_abc.py', 'PYMODULE'),
+  ('_py_warnings', 'C:\\Python314\\Lib\\_py_warnings.py', 'PYMODULE'),
+  ('_pydatetime', 'C:\\Python314\\Lib\\_pydatetime.py', 'PYMODULE'),
+  ('_pydecimal', 'C:\\Python314\\Lib\\_pydecimal.py', 'PYMODULE'),
+  ('_pyrepl', 'C:\\Python314\\Lib\\_pyrepl\\__init__.py', 'PYMODULE'),
+  ('_pyrepl.pager', 'C:\\Python314\\Lib\\_pyrepl\\pager.py', 'PYMODULE'),
+  ('_pyrepl.trace', 'C:\\Python314\\Lib\\_pyrepl\\trace.py', 'PYMODULE'),
+  ('_pyrepl.types', 'C:\\Python314\\Lib\\_pyrepl\\types.py', 'PYMODULE'),
+  ('_pyrepl.utils', 'C:\\Python314\\Lib\\_pyrepl\\utils.py', 'PYMODULE'),
+  ('_strptime', 'C:\\Python314\\Lib\\_strptime.py', 'PYMODULE'),
+  ('_threading_local', 'C:\\Python314\\Lib\\_threading_local.py', 'PYMODULE'),
+  ('annotationlib', 'C:\\Python314\\Lib\\annotationlib.py', 'PYMODULE'),
+  ('argparse', 'C:\\Python314\\Lib\\argparse.py', 'PYMODULE'),
+  ('ast', 'C:\\Python314\\Lib\\ast.py', 'PYMODULE'),
+  ('asyncio', 'C:\\Python314\\Lib\\asyncio\\__init__.py', 'PYMODULE'),
+  ('asyncio.base_events',
+   'C:\\Python314\\Lib\\asyncio\\base_events.py',
+   'PYMODULE'),
+  ('asyncio.base_futures',
+   'C:\\Python314\\Lib\\asyncio\\base_futures.py',
+   'PYMODULE'),
+  ('asyncio.base_subprocess',
+   'C:\\Python314\\Lib\\asyncio\\base_subprocess.py',
+   'PYMODULE'),
+  ('asyncio.base_tasks',
+   'C:\\Python314\\Lib\\asyncio\\base_tasks.py',
+   'PYMODULE'),
+  ('asyncio.constants',
+   'C:\\Python314\\Lib\\asyncio\\constants.py',
+   'PYMODULE'),
+  ('asyncio.coroutines',
+   'C:\\Python314\\Lib\\asyncio\\coroutines.py',
+   'PYMODULE'),
+  ('asyncio.events', 'C:\\Python314\\Lib\\asyncio\\events.py', 'PYMODULE'),
+  ('asyncio.exceptions',
+   'C:\\Python314\\Lib\\asyncio\\exceptions.py',
+   'PYMODULE'),
+  ('asyncio.format_helpers',
+   'C:\\Python314\\Lib\\asyncio\\format_helpers.py',
+   'PYMODULE'),
+  ('asyncio.futures', 'C:\\Python314\\Lib\\asyncio\\futures.py', 'PYMODULE'),
+  ('asyncio.graph', 'C:\\Python314\\Lib\\asyncio\\graph.py', 'PYMODULE'),
+  ('asyncio.locks', 'C:\\Python314\\Lib\\asyncio\\locks.py', 'PYMODULE'),
+  ('asyncio.log', 'C:\\Python314\\Lib\\asyncio\\log.py', 'PYMODULE'),
+  ('asyncio.mixins', 'C:\\Python314\\Lib\\asyncio\\mixins.py', 'PYMODULE'),
+  ('asyncio.proactor_events',
+   'C:\\Python314\\Lib\\asyncio\\proactor_events.py',
+   'PYMODULE'),
+  ('asyncio.protocols',
+   'C:\\Python314\\Lib\\asyncio\\protocols.py',
+   'PYMODULE'),
+  ('asyncio.queues', 'C:\\Python314\\Lib\\asyncio\\queues.py', 'PYMODULE'),
+  ('asyncio.runners', 'C:\\Python314\\Lib\\asyncio\\runners.py', 'PYMODULE'),
+  ('asyncio.selector_events',
+   'C:\\Python314\\Lib\\asyncio\\selector_events.py',
+   'PYMODULE'),
+  ('asyncio.sslproto', 'C:\\Python314\\Lib\\asyncio\\sslproto.py', 'PYMODULE'),
+  ('asyncio.staggered',
+   'C:\\Python314\\Lib\\asyncio\\staggered.py',
+   'PYMODULE'),
+  ('asyncio.streams', 'C:\\Python314\\Lib\\asyncio\\streams.py', 'PYMODULE'),
+  ('asyncio.subprocess',
+   'C:\\Python314\\Lib\\asyncio\\subprocess.py',
+   'PYMODULE'),
+  ('asyncio.taskgroups',
+   'C:\\Python314\\Lib\\asyncio\\taskgroups.py',
+   'PYMODULE'),
+  ('asyncio.tasks', 'C:\\Python314\\Lib\\asyncio\\tasks.py', 'PYMODULE'),
+  ('asyncio.threads', 'C:\\Python314\\Lib\\asyncio\\threads.py', 'PYMODULE'),
+  ('asyncio.timeouts', 'C:\\Python314\\Lib\\asyncio\\timeouts.py', 'PYMODULE'),
+  ('asyncio.transports',
+   'C:\\Python314\\Lib\\asyncio\\transports.py',
+   'PYMODULE'),
+  ('asyncio.trsock', 'C:\\Python314\\Lib\\asyncio\\trsock.py', 'PYMODULE'),
+  ('asyncio.unix_events',
+   'C:\\Python314\\Lib\\asyncio\\unix_events.py',
+   'PYMODULE'),
+  ('asyncio.windows_events',
+   'C:\\Python314\\Lib\\asyncio\\windows_events.py',
+   'PYMODULE'),
+  ('asyncio.windows_utils',
+   'C:\\Python314\\Lib\\asyncio\\windows_utils.py',
+   'PYMODULE'),
+  ('base64', 'C:\\Python314\\Lib\\base64.py', 'PYMODULE'),
+  ('bdb', 'C:\\Python314\\Lib\\bdb.py', 'PYMODULE'),
+  ('bisect', 'C:\\Python314\\Lib\\bisect.py', 'PYMODULE'),
+  ('bz2', 'C:\\Python314\\Lib\\bz2.py', 'PYMODULE'),
+  ('calendar', 'C:\\Python314\\Lib\\calendar.py', 'PYMODULE'),
+  ('charset_normalizer',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\charset_normalizer\\__init__.py',
+   'PYMODULE'),
+  ('charset_normalizer.api',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\charset_normalizer\\api.py',
+   'PYMODULE'),
+  ('charset_normalizer.constant',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\charset_normalizer\\constant.py',
+   'PYMODULE'),
+  ('charset_normalizer.legacy',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\charset_normalizer\\legacy.py',
+   'PYMODULE'),
+  ('charset_normalizer.models',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\charset_normalizer\\models.py',
+   'PYMODULE'),
+  ('charset_normalizer.utils',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\charset_normalizer\\utils.py',
+   'PYMODULE'),
+  ('charset_normalizer.version',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\charset_normalizer\\version.py',
+   'PYMODULE'),
+  ('cmd', 'C:\\Python314\\Lib\\cmd.py', 'PYMODULE'),
+  ('code', 'C:\\Python314\\Lib\\code.py', 'PYMODULE'),
+  ('codeop', 'C:\\Python314\\Lib\\codeop.py', 'PYMODULE'),
+  ('colorsys', 'C:\\Python314\\Lib\\colorsys.py', 'PYMODULE'),
+  ('commctrl',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\win32\\lib\\commctrl.py',
+   'PYMODULE'),
+  ('compression', 'C:\\Python314\\Lib\\compression\\__init__.py', 'PYMODULE'),
+  ('compression._common',
+   'C:\\Python314\\Lib\\compression\\_common\\__init__.py',
+   'PYMODULE'),
+  ('compression._common._streams',
+   'C:\\Python314\\Lib\\compression\\_common\\_streams.py',
+   'PYMODULE'),
+  ('compression.zstd',
+   'C:\\Python314\\Lib\\compression\\zstd\\__init__.py',
+   'PYMODULE'),
+  ('compression.zstd._zstdfile',
+   'C:\\Python314\\Lib\\compression\\zstd\\_zstdfile.py',
+   'PYMODULE'),
+  ('concurrent', 'C:\\Python314\\Lib\\concurrent\\__init__.py', 'PYMODULE'),
+  ('concurrent.futures',
+   'C:\\Python314\\Lib\\concurrent\\futures\\__init__.py',
+   'PYMODULE'),
+  ('concurrent.futures._base',
+   'C:\\Python314\\Lib\\concurrent\\futures\\_base.py',
+   'PYMODULE'),
+  ('concurrent.futures.interpreter',
+   'C:\\Python314\\Lib\\concurrent\\futures\\interpreter.py',
+   'PYMODULE'),
+  ('concurrent.futures.process',
+   'C:\\Python314\\Lib\\concurrent\\futures\\process.py',
+   'PYMODULE'),
+  ('concurrent.futures.thread',
+   'C:\\Python314\\Lib\\concurrent\\futures\\thread.py',
+   'PYMODULE'),
+  ('concurrent.interpreters',
+   'C:\\Python314\\Lib\\concurrent\\interpreters\\__init__.py',
+   'PYMODULE'),
+  ('concurrent.interpreters._crossinterp',
+   'C:\\Python314\\Lib\\concurrent\\interpreters\\_crossinterp.py',
+   'PYMODULE'),
+  ('concurrent.interpreters._queues',
+   'C:\\Python314\\Lib\\concurrent\\interpreters\\_queues.py',
+   'PYMODULE'),
+  ('contextlib', 'C:\\Python314\\Lib\\contextlib.py', 'PYMODULE'),
+  ('contextvars', 'C:\\Python314\\Lib\\contextvars.py', 'PYMODULE'),
+  ('copy', 'C:\\Python314\\Lib\\copy.py', 'PYMODULE'),
+  ('core',
+   'C:\\Users\\ROYAL  COMPUTERS\\Desktop\\Quick Tools\\core\\__init__.py',
+   'PYMODULE'),
+  ('core.converters',
+   'C:\\Users\\ROYAL  COMPUTERS\\Desktop\\Quick Tools\\core\\converters.py',
+   'PYMODULE'),
+  ('csv', 'C:\\Python314\\Lib\\csv.py', 'PYMODULE'),
+  ('ctypes', 'C:\\Python314\\Lib\\ctypes\\__init__.py', 'PYMODULE'),
+  ('ctypes._aix', 'C:\\Python314\\Lib\\ctypes\\_aix.py', 'PYMODULE'),
+  ('ctypes._endian', 'C:\\Python314\\Lib\\ctypes\\_endian.py', 'PYMODULE'),
+  ('ctypes._layout', 'C:\\Python314\\Lib\\ctypes\\_layout.py', 'PYMODULE'),
+  ('ctypes.macholib',
+   'C:\\Python314\\Lib\\ctypes\\macholib\\__init__.py',
+   'PYMODULE'),
+  ('ctypes.macholib.dyld',
+   'C:\\Python314\\Lib\\ctypes\\macholib\\dyld.py',
+   'PYMODULE'),
+  ('ctypes.macholib.dylib',
+   'C:\\Python314\\Lib\\ctypes\\macholib\\dylib.py',
+   'PYMODULE'),
+  ('ctypes.macholib.framework',
+   'C:\\Python314\\Lib\\ctypes\\macholib\\framework.py',
+   'PYMODULE'),
+  ('ctypes.util', 'C:\\Python314\\Lib\\ctypes\\util.py', 'PYMODULE'),
+  ('ctypes.wintypes', 'C:\\Python314\\Lib\\ctypes\\wintypes.py', 'PYMODULE'),
+  ('customtkinter',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\customtkinter\\__init__.py',
+   'PYMODULE'),
+  ('customtkinter.windows',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\customtkinter\\windows\\__init__.py',
+   'PYMODULE'),
+  ('customtkinter.windows.ctk_input_dialog',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\customtkinter\\windows\\ctk_input_dialog.py',
+   'PYMODULE'),
+  ('customtkinter.windows.ctk_tk',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\customtkinter\\windows\\ctk_tk.py',
+   'PYMODULE'),
+  ('customtkinter.windows.ctk_toplevel',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\customtkinter\\windows\\ctk_toplevel.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\customtkinter\\windows\\widgets\\__init__.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.appearance_mode',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\customtkinter\\windows\\widgets\\appearance_mode\\__init__.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.appearance_mode.appearance_mode_base_class',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\customtkinter\\windows\\widgets\\appearance_mode\\appearance_mode_base_class.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.appearance_mode.appearance_mode_tracker',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\customtkinter\\windows\\widgets\\appearance_mode\\appearance_mode_tracker.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.core_rendering',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\customtkinter\\windows\\widgets\\core_rendering\\__init__.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.core_rendering.ctk_canvas',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\customtkinter\\windows\\widgets\\core_rendering\\ctk_canvas.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.core_rendering.draw_engine',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\customtkinter\\windows\\widgets\\core_rendering\\draw_engine.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.core_widget_classes',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\customtkinter\\windows\\widgets\\core_widget_classes\\__init__.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.core_widget_classes.ctk_base_class',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\customtkinter\\windows\\widgets\\core_widget_classes\\ctk_base_class.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.core_widget_classes.dropdown_menu',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\customtkinter\\windows\\widgets\\core_widget_classes\\dropdown_menu.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.ctk_button',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\customtkinter\\windows\\widgets\\ctk_button.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.ctk_checkbox',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\customtkinter\\windows\\widgets\\ctk_checkbox.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.ctk_combobox',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\customtkinter\\windows\\widgets\\ctk_combobox.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.ctk_entry',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\customtkinter\\windows\\widgets\\ctk_entry.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.ctk_frame',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\customtkinter\\windows\\widgets\\ctk_frame.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.ctk_label',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\customtkinter\\windows\\widgets\\ctk_label.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.ctk_optionmenu',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\customtkinter\\windows\\widgets\\ctk_optionmenu.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.ctk_progressbar',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\customtkinter\\windows\\widgets\\ctk_progressbar.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.ctk_radiobutton',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\customtkinter\\windows\\widgets\\ctk_radiobutton.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.ctk_scrollable_frame',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\customtkinter\\windows\\widgets\\ctk_scrollable_frame.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.ctk_scrollbar',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\customtkinter\\windows\\widgets\\ctk_scrollbar.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.ctk_segmented_button',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\customtkinter\\windows\\widgets\\ctk_segmented_button.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.ctk_slider',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\customtkinter\\windows\\widgets\\ctk_slider.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.ctk_switch',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\customtkinter\\windows\\widgets\\ctk_switch.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.ctk_tabview',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\customtkinter\\windows\\widgets\\ctk_tabview.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.ctk_textbox',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\customtkinter\\windows\\widgets\\ctk_textbox.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.font',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\customtkinter\\windows\\widgets\\font\\__init__.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.font.ctk_font',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\customtkinter\\windows\\widgets\\font\\ctk_font.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.font.font_manager',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\customtkinter\\windows\\widgets\\font\\font_manager.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.image',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\customtkinter\\windows\\widgets\\image\\__init__.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.image.ctk_image',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\customtkinter\\windows\\widgets\\image\\ctk_image.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.scaling',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\customtkinter\\windows\\widgets\\scaling\\__init__.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.scaling.scaling_base_class',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\customtkinter\\windows\\widgets\\scaling\\scaling_base_class.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.scaling.scaling_tracker',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\customtkinter\\windows\\widgets\\scaling\\scaling_tracker.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.theme',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\customtkinter\\windows\\widgets\\theme\\__init__.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.theme.theme_manager',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\customtkinter\\windows\\widgets\\theme\\theme_manager.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.utility',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\customtkinter\\windows\\widgets\\utility\\__init__.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.utility.utility_functions',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\customtkinter\\windows\\widgets\\utility\\utility_functions.py',
+   'PYMODULE'),
+  ('darkdetect',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\darkdetect\\__init__.py',
+   'PYMODULE'),
+  ('darkdetect._dummy',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\darkdetect\\_dummy.py',
+   'PYMODULE'),
+  ('darkdetect._linux_detect',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\darkdetect\\_linux_detect.py',
+   'PYMODULE'),
+  ('darkdetect._mac_detect',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\darkdetect\\_mac_detect.py',
+   'PYMODULE'),
+  ('darkdetect._windows_detect',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\darkdetect\\_windows_detect.py',
+   'PYMODULE'),
+  ('dataclasses', 'C:\\Python314\\Lib\\dataclasses.py', 'PYMODULE'),
+  ('datetime', 'C:\\Python314\\Lib\\datetime.py', 'PYMODULE'),
+  ('decimal', 'C:\\Python314\\Lib\\decimal.py', 'PYMODULE'),
+  ('defusedxml',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\defusedxml\\__init__.py',
+   'PYMODULE'),
+  ('defusedxml.ElementTree',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\defusedxml\\ElementTree.py',
+   'PYMODULE'),
+  ('defusedxml.cElementTree',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\defusedxml\\cElementTree.py',
+   'PYMODULE'),
+  ('defusedxml.common',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\defusedxml\\common.py',
+   'PYMODULE'),
+  ('defusedxml.expatbuilder',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\defusedxml\\expatbuilder.py',
+   'PYMODULE'),
+  ('defusedxml.expatreader',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\defusedxml\\expatreader.py',
+   'PYMODULE'),
+  ('defusedxml.minidom',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\defusedxml\\minidom.py',
+   'PYMODULE'),
+  ('defusedxml.pulldom',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\defusedxml\\pulldom.py',
+   'PYMODULE'),
+  ('defusedxml.sax',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\defusedxml\\sax.py',
+   'PYMODULE'),
+  ('defusedxml.xmlrpc',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\defusedxml\\xmlrpc.py',
+   'PYMODULE'),
+  ('difflib', 'C:\\Python314\\Lib\\difflib.py', 'PYMODULE'),
+  ('dis', 'C:\\Python314\\Lib\\dis.py', 'PYMODULE'),
+  ('doctest', 'C:\\Python314\\Lib\\doctest.py', 'PYMODULE'),
+  ('docx',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\__init__.py',
+   'PYMODULE'),
+  ('docx.api',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\api.py',
+   'PYMODULE'),
+  ('docx.blkcntnr',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\blkcntnr.py',
+   'PYMODULE'),
+  ('docx.comments',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\comments.py',
+   'PYMODULE'),
+  ('docx.dml',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\dml\\__init__.py',
+   'PYMODULE'),
+  ('docx.dml.color',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\dml\\color.py',
+   'PYMODULE'),
+  ('docx.document',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\document.py',
+   'PYMODULE'),
+  ('docx.drawing',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\drawing\\__init__.py',
+   'PYMODULE'),
+  ('docx.enum',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\enum\\__init__.py',
+   'PYMODULE'),
+  ('docx.enum.base',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\enum\\base.py',
+   'PYMODULE'),
+  ('docx.enum.dml',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\enum\\dml.py',
+   'PYMODULE'),
+  ('docx.enum.section',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\enum\\section.py',
+   'PYMODULE'),
+  ('docx.enum.shape',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\enum\\shape.py',
+   'PYMODULE'),
+  ('docx.enum.style',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\enum\\style.py',
+   'PYMODULE'),
+  ('docx.enum.table',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\enum\\table.py',
+   'PYMODULE'),
+  ('docx.enum.text',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\enum\\text.py',
+   'PYMODULE'),
+  ('docx.exceptions',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\exceptions.py',
+   'PYMODULE'),
+  ('docx.image',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\image\\__init__.py',
+   'PYMODULE'),
+  ('docx.image.bmp',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\image\\bmp.py',
+   'PYMODULE'),
+  ('docx.image.constants',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\image\\constants.py',
+   'PYMODULE'),
+  ('docx.image.exceptions',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\image\\exceptions.py',
+   'PYMODULE'),
+  ('docx.image.gif',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\image\\gif.py',
+   'PYMODULE'),
+  ('docx.image.helpers',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\image\\helpers.py',
+   'PYMODULE'),
+  ('docx.image.image',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\image\\image.py',
+   'PYMODULE'),
+  ('docx.image.jpeg',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\image\\jpeg.py',
+   'PYMODULE'),
+  ('docx.image.png',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\image\\png.py',
+   'PYMODULE'),
+  ('docx.image.tiff',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\image\\tiff.py',
+   'PYMODULE'),
+  ('docx.opc',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\opc\\__init__.py',
+   'PYMODULE'),
+  ('docx.opc.constants',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\opc\\constants.py',
+   'PYMODULE'),
+  ('docx.opc.coreprops',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\opc\\coreprops.py',
+   'PYMODULE'),
+  ('docx.opc.exceptions',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\opc\\exceptions.py',
+   'PYMODULE'),
+  ('docx.opc.oxml',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\opc\\oxml.py',
+   'PYMODULE'),
+  ('docx.opc.package',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\opc\\package.py',
+   'PYMODULE'),
+  ('docx.opc.packuri',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\opc\\packuri.py',
+   'PYMODULE'),
+  ('docx.opc.part',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\opc\\part.py',
+   'PYMODULE'),
+  ('docx.opc.parts',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\opc\\parts\\__init__.py',
+   'PYMODULE'),
+  ('docx.opc.parts.coreprops',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\opc\\parts\\coreprops.py',
+   'PYMODULE'),
+  ('docx.opc.phys_pkg',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\opc\\phys_pkg.py',
+   'PYMODULE'),
+  ('docx.opc.pkgreader',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\opc\\pkgreader.py',
+   'PYMODULE'),
+  ('docx.opc.pkgwriter',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\opc\\pkgwriter.py',
+   'PYMODULE'),
+  ('docx.opc.rel',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\opc\\rel.py',
+   'PYMODULE'),
+  ('docx.opc.shared',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\opc\\shared.py',
+   'PYMODULE'),
+  ('docx.opc.spec',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\opc\\spec.py',
+   'PYMODULE'),
+  ('docx.oxml',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\oxml\\__init__.py',
+   'PYMODULE'),
+  ('docx.oxml.comments',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\oxml\\comments.py',
+   'PYMODULE'),
+  ('docx.oxml.coreprops',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\oxml\\coreprops.py',
+   'PYMODULE'),
+  ('docx.oxml.document',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\oxml\\document.py',
+   'PYMODULE'),
+  ('docx.oxml.drawing',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\oxml\\drawing.py',
+   'PYMODULE'),
+  ('docx.oxml.exceptions',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\oxml\\exceptions.py',
+   'PYMODULE'),
+  ('docx.oxml.ns',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\oxml\\ns.py',
+   'PYMODULE'),
+  ('docx.oxml.numbering',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\oxml\\numbering.py',
+   'PYMODULE'),
+  ('docx.oxml.parser',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\oxml\\parser.py',
+   'PYMODULE'),
+  ('docx.oxml.section',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\oxml\\section.py',
+   'PYMODULE'),
+  ('docx.oxml.settings',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\oxml\\settings.py',
+   'PYMODULE'),
+  ('docx.oxml.shape',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\oxml\\shape.py',
+   'PYMODULE'),
+  ('docx.oxml.shared',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\oxml\\shared.py',
+   'PYMODULE'),
+  ('docx.oxml.simpletypes',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\oxml\\simpletypes.py',
+   'PYMODULE'),
+  ('docx.oxml.styles',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\oxml\\styles.py',
+   'PYMODULE'),
+  ('docx.oxml.table',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\oxml\\table.py',
+   'PYMODULE'),
+  ('docx.oxml.text',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\oxml\\text\\__init__.py',
+   'PYMODULE'),
+  ('docx.oxml.text.font',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\oxml\\text\\font.py',
+   'PYMODULE'),
+  ('docx.oxml.text.hyperlink',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\oxml\\text\\hyperlink.py',
+   'PYMODULE'),
+  ('docx.oxml.text.pagebreak',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\oxml\\text\\pagebreak.py',
+   'PYMODULE'),
+  ('docx.oxml.text.paragraph',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\oxml\\text\\paragraph.py',
+   'PYMODULE'),
+  ('docx.oxml.text.parfmt',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\oxml\\text\\parfmt.py',
+   'PYMODULE'),
+  ('docx.oxml.text.run',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\oxml\\text\\run.py',
+   'PYMODULE'),
+  ('docx.oxml.xmlchemy',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\oxml\\xmlchemy.py',
+   'PYMODULE'),
+  ('docx.package',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\package.py',
+   'PYMODULE'),
+  ('docx.parts',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\parts\\__init__.py',
+   'PYMODULE'),
+  ('docx.parts.comments',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\parts\\comments.py',
+   'PYMODULE'),
+  ('docx.parts.document',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\parts\\document.py',
+   'PYMODULE'),
+  ('docx.parts.hdrftr',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\parts\\hdrftr.py',
+   'PYMODULE'),
+  ('docx.parts.image',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\parts\\image.py',
+   'PYMODULE'),
+  ('docx.parts.numbering',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\parts\\numbering.py',
+   'PYMODULE'),
+  ('docx.parts.settings',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\parts\\settings.py',
+   'PYMODULE'),
+  ('docx.parts.story',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\parts\\story.py',
+   'PYMODULE'),
+  ('docx.parts.styles',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\parts\\styles.py',
+   'PYMODULE'),
+  ('docx.section',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\section.py',
+   'PYMODULE'),
+  ('docx.settings',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\settings.py',
+   'PYMODULE'),
+  ('docx.shape',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\shape.py',
+   'PYMODULE'),
+  ('docx.shared',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\shared.py',
+   'PYMODULE'),
+  ('docx.styles',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\styles\\__init__.py',
+   'PYMODULE'),
+  ('docx.styles.latent',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\styles\\latent.py',
+   'PYMODULE'),
+  ('docx.styles.style',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\styles\\style.py',
+   'PYMODULE'),
+  ('docx.styles.styles',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\styles\\styles.py',
+   'PYMODULE'),
+  ('docx.table',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\table.py',
+   'PYMODULE'),
+  ('docx.text',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\text\\__init__.py',
+   'PYMODULE'),
+  ('docx.text.font',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\text\\font.py',
+   'PYMODULE'),
+  ('docx.text.hyperlink',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\text\\hyperlink.py',
+   'PYMODULE'),
+  ('docx.text.pagebreak',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\text\\pagebreak.py',
+   'PYMODULE'),
+  ('docx.text.paragraph',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\text\\paragraph.py',
+   'PYMODULE'),
+  ('docx.text.parfmt',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\text\\parfmt.py',
+   'PYMODULE'),
+  ('docx.text.run',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\text\\run.py',
+   'PYMODULE'),
+  ('docx.text.tabstops',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\text\\tabstops.py',
+   'PYMODULE'),
+  ('docx.types',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\docx\\types.py',
+   'PYMODULE'),
+  ('email', 'C:\\Python314\\Lib\\email\\__init__.py', 'PYMODULE'),
+  ('email._encoded_words',
+   'C:\\Python314\\Lib\\email\\_encoded_words.py',
+   'PYMODULE'),
+  ('email._header_value_parser',
+   'C:\\Python314\\Lib\\email\\_header_value_parser.py',
+   'PYMODULE'),
+  ('email._parseaddr', 'C:\\Python314\\Lib\\email\\_parseaddr.py', 'PYMODULE'),
+  ('email._policybase',
+   'C:\\Python314\\Lib\\email\\_policybase.py',
+   'PYMODULE'),
+  ('email.base64mime', 'C:\\Python314\\Lib\\email\\base64mime.py', 'PYMODULE'),
+  ('email.charset', 'C:\\Python314\\Lib\\email\\charset.py', 'PYMODULE'),
+  ('email.contentmanager',
+   'C:\\Python314\\Lib\\email\\contentmanager.py',
+   'PYMODULE'),
+  ('email.encoders', 'C:\\Python314\\Lib\\email\\encoders.py', 'PYMODULE'),
+  ('email.errors', 'C:\\Python314\\Lib\\email\\errors.py', 'PYMODULE'),
+  ('email.feedparser', 'C:\\Python314\\Lib\\email\\feedparser.py', 'PYMODULE'),
+  ('email.generator', 'C:\\Python314\\Lib\\email\\generator.py', 'PYMODULE'),
+  ('email.header', 'C:\\Python314\\Lib\\email\\header.py', 'PYMODULE'),
+  ('email.headerregistry',
+   'C:\\Python314\\Lib\\email\\headerregistry.py',
+   'PYMODULE'),
+  ('email.iterators', 'C:\\Python314\\Lib\\email\\iterators.py', 'PYMODULE'),
+  ('email.message', 'C:\\Python314\\Lib\\email\\message.py', 'PYMODULE'),
+  ('email.parser', 'C:\\Python314\\Lib\\email\\parser.py', 'PYMODULE'),
+  ('email.policy', 'C:\\Python314\\Lib\\email\\policy.py', 'PYMODULE'),
+  ('email.quoprimime', 'C:\\Python314\\Lib\\email\\quoprimime.py', 'PYMODULE'),
+  ('email.utils', 'C:\\Python314\\Lib\\email\\utils.py', 'PYMODULE'),
+  ('fileinput', 'C:\\Python314\\Lib\\fileinput.py', 'PYMODULE'),
+  ('fitz',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fitz\\__init__.py',
+   'PYMODULE'),
+  ('fnmatch', 'C:\\Python314\\Lib\\fnmatch.py', 'PYMODULE'),
+  ('fontTools',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\__init__.py',
+   'PYMODULE'),
+  ('fontTools.agl',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\agl.py',
+   'PYMODULE'),
+  ('fontTools.cffLib',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\cffLib\\__init__.py',
+   'PYMODULE'),
+  ('fontTools.cffLib.CFF2ToCFF',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\cffLib\\CFF2ToCFF.py',
+   'PYMODULE'),
+  ('fontTools.cffLib.CFFToCFF2',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\cffLib\\CFFToCFF2.py',
+   'PYMODULE'),
+  ('fontTools.cffLib.specializer',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\cffLib\\specializer.py',
+   'PYMODULE'),
+  ('fontTools.cffLib.transforms',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\cffLib\\transforms.py',
+   'PYMODULE'),
+  ('fontTools.cffLib.width',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\cffLib\\width.py',
+   'PYMODULE'),
+  ('fontTools.colorLib',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\colorLib\\__init__.py',
+   'PYMODULE'),
+  ('fontTools.colorLib.builder',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\colorLib\\builder.py',
+   'PYMODULE'),
+  ('fontTools.colorLib.errors',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\colorLib\\errors.py',
+   'PYMODULE'),
+  ('fontTools.colorLib.geometry',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\colorLib\\geometry.py',
+   'PYMODULE'),
+  ('fontTools.colorLib.table_builder',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\colorLib\\table_builder.py',
+   'PYMODULE'),
+  ('fontTools.colorLib.unbuilder',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\colorLib\\unbuilder.py',
+   'PYMODULE'),
+  ('fontTools.config',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\config\\__init__.py',
+   'PYMODULE'),
+  ('fontTools.designspaceLib',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\designspaceLib\\__init__.py',
+   'PYMODULE'),
+  ('fontTools.designspaceLib.split',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\designspaceLib\\split.py',
+   'PYMODULE'),
+  ('fontTools.designspaceLib.statNames',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\designspaceLib\\statNames.py',
+   'PYMODULE'),
+  ('fontTools.designspaceLib.types',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\designspaceLib\\types.py',
+   'PYMODULE'),
+  ('fontTools.encodings',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\encodings\\__init__.py',
+   'PYMODULE'),
+  ('fontTools.encodings.StandardEncoding',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\encodings\\StandardEncoding.py',
+   'PYMODULE'),
+  ('fontTools.encodings.codecs',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\encodings\\codecs.py',
+   'PYMODULE'),
+  ('fontTools.feaLib',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\feaLib\\__init__.py',
+   'PYMODULE'),
+  ('fontTools.feaLib.ast',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\feaLib\\ast.py',
+   'PYMODULE'),
+  ('fontTools.feaLib.error',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\feaLib\\error.py',
+   'PYMODULE'),
+  ('fontTools.feaLib.location',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\feaLib\\location.py',
+   'PYMODULE'),
+  ('fontTools.feaLib.lookupDebugInfo',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\feaLib\\lookupDebugInfo.py',
+   'PYMODULE'),
+  ('fontTools.misc',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\misc\\__init__.py',
+   'PYMODULE'),
+  ('fontTools.misc.arrayTools',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\misc\\arrayTools.py',
+   'PYMODULE'),
+  ('fontTools.misc.classifyTools',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\misc\\classifyTools.py',
+   'PYMODULE'),
+  ('fontTools.misc.cliTools',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\misc\\cliTools.py',
+   'PYMODULE'),
+  ('fontTools.misc.configTools',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\misc\\configTools.py',
+   'PYMODULE'),
+  ('fontTools.misc.cython',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\misc\\cython.py',
+   'PYMODULE'),
+  ('fontTools.misc.dictTools',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\misc\\dictTools.py',
+   'PYMODULE'),
+  ('fontTools.misc.encodingTools',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\misc\\encodingTools.py',
+   'PYMODULE'),
+  ('fontTools.misc.enumTools',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\misc\\enumTools.py',
+   'PYMODULE'),
+  ('fontTools.misc.etree',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\misc\\etree.py',
+   'PYMODULE'),
+  ('fontTools.misc.filenames',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\misc\\filenames.py',
+   'PYMODULE'),
+  ('fontTools.misc.fixedTools',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\misc\\fixedTools.py',
+   'PYMODULE'),
+  ('fontTools.misc.intTools',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\misc\\intTools.py',
+   'PYMODULE'),
+  ('fontTools.misc.iterTools',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\misc\\iterTools.py',
+   'PYMODULE'),
+  ('fontTools.misc.lazyTools',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\misc\\lazyTools.py',
+   'PYMODULE'),
+  ('fontTools.misc.loggingTools',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\misc\\loggingTools.py',
+   'PYMODULE'),
+  ('fontTools.misc.macCreatorType',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\misc\\macCreatorType.py',
+   'PYMODULE'),
+  ('fontTools.misc.macRes',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\misc\\macRes.py',
+   'PYMODULE'),
+  ('fontTools.misc.plistlib',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\misc\\plistlib\\__init__.py',
+   'PYMODULE'),
+  ('fontTools.misc.psCharStrings',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\misc\\psCharStrings.py',
+   'PYMODULE'),
+  ('fontTools.misc.roundTools',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\misc\\roundTools.py',
+   'PYMODULE'),
+  ('fontTools.misc.sstruct',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\misc\\sstruct.py',
+   'PYMODULE'),
+  ('fontTools.misc.textTools',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\misc\\textTools.py',
+   'PYMODULE'),
+  ('fontTools.misc.timeTools',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\misc\\timeTools.py',
+   'PYMODULE'),
+  ('fontTools.misc.transform',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\misc\\transform.py',
+   'PYMODULE'),
+  ('fontTools.misc.treeTools',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\misc\\treeTools.py',
+   'PYMODULE'),
+  ('fontTools.misc.vector',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\misc\\vector.py',
+   'PYMODULE'),
+  ('fontTools.misc.visitor',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\misc\\visitor.py',
+   'PYMODULE'),
+  ('fontTools.misc.xmlReader',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\misc\\xmlReader.py',
+   'PYMODULE'),
+  ('fontTools.misc.xmlWriter',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\misc\\xmlWriter.py',
+   'PYMODULE'),
+  ('fontTools.otlLib',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\otlLib\\__init__.py',
+   'PYMODULE'),
+  ('fontTools.otlLib.builder',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\otlLib\\builder.py',
+   'PYMODULE'),
+  ('fontTools.otlLib.error',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\otlLib\\error.py',
+   'PYMODULE'),
+  ('fontTools.otlLib.maxContextCalc',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\otlLib\\maxContextCalc.py',
+   'PYMODULE'),
+  ('fontTools.otlLib.optimize',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\otlLib\\optimize\\__init__.py',
+   'PYMODULE'),
+  ('fontTools.otlLib.optimize.gpos',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\otlLib\\optimize\\gpos.py',
+   'PYMODULE'),
+  ('fontTools.pens',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\pens\\__init__.py',
+   'PYMODULE'),
+  ('fontTools.pens.basePen',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\pens\\basePen.py',
+   'PYMODULE'),
+  ('fontTools.pens.boundsPen',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\pens\\boundsPen.py',
+   'PYMODULE'),
+  ('fontTools.pens.filterPen',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\pens\\filterPen.py',
+   'PYMODULE'),
+  ('fontTools.pens.pointPen',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\pens\\pointPen.py',
+   'PYMODULE'),
+  ('fontTools.pens.recordingPen',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\pens\\recordingPen.py',
+   'PYMODULE'),
+  ('fontTools.pens.reverseContourPen',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\pens\\reverseContourPen.py',
+   'PYMODULE'),
+  ('fontTools.pens.t2CharStringPen',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\pens\\t2CharStringPen.py',
+   'PYMODULE'),
+  ('fontTools.pens.transformPen',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\pens\\transformPen.py',
+   'PYMODULE'),
+  ('fontTools.pens.ttGlyphPen',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\pens\\ttGlyphPen.py',
+   'PYMODULE'),
+  ('fontTools.subset',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\subset\\__init__.py',
+   'PYMODULE'),
+  ('fontTools.subset.cff',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\subset\\cff.py',
+   'PYMODULE'),
+  ('fontTools.subset.svg',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\subset\\svg.py',
+   'PYMODULE'),
+  ('fontTools.subset.util',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\subset\\util.py',
+   'PYMODULE'),
+  ('fontTools.ttLib',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\__init__.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.macUtils',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\macUtils.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.removeOverlaps',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\removeOverlaps.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.reorderGlyphs',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\reorderGlyphs.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.sfnt',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\sfnt.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.standardGlyphOrder',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\standardGlyphOrder.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\__init__.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.B_A_S_E_',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\B_A_S_E_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.BitmapGlyphMetrics',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\BitmapGlyphMetrics.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.C_B_D_T_',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\C_B_D_T_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.C_B_L_C_',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\C_B_L_C_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.C_F_F_',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\C_F_F_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.C_F_F__2',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\C_F_F__2.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.C_O_L_R_',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\C_O_L_R_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.C_P_A_L_',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\C_P_A_L_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.D_S_I_G_',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\D_S_I_G_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.D__e_b_g',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\D__e_b_g.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.DefaultTable',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\DefaultTable.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.E_B_D_T_',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\E_B_D_T_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.E_B_L_C_',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\E_B_L_C_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.F_F_T_M_',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\F_F_T_M_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.F__e_a_t',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\F__e_a_t.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.G_D_E_F_',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\G_D_E_F_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.G_P_O_S_',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\G_P_O_S_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.G_S_U_B_',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\G_S_U_B_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.G_V_A_R_',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\G_V_A_R_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.G__l_a_t',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\G__l_a_t.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.G__l_o_c',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\G__l_o_c.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.H_V_A_R_',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\H_V_A_R_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.J_S_T_F_',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\J_S_T_F_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.L_T_S_H_',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\L_T_S_H_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.M_A_T_H_',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\M_A_T_H_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.M_V_A_R_',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\M_V_A_R_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.O_S_2f_2',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\O_S_2f_2.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.S_T_A_T_',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\S_T_A_T_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.S_V_G_',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\S_V_G_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.S__i_l_f',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\S__i_l_f.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.S__i_l_l',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\S__i_l_l.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.T_S_I_B_',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\T_S_I_B_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.T_S_I_C_',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\T_S_I_C_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.T_S_I_D_',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\T_S_I_D_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.T_S_I_J_',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\T_S_I_J_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.T_S_I_P_',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\T_S_I_P_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.T_S_I_S_',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\T_S_I_S_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.T_S_I_V_',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\T_S_I_V_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.T_S_I__0',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\T_S_I__0.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.T_S_I__1',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\T_S_I__1.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.T_S_I__2',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\T_S_I__2.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.T_S_I__3',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\T_S_I__3.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.T_S_I__5',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\T_S_I__5.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.T_T_F_A_',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\T_T_F_A_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.TupleVariation',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\TupleVariation.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.V_A_R_C_',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\V_A_R_C_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.V_D_M_X_',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\V_D_M_X_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.V_O_R_G_',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\V_O_R_G_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.V_V_A_R_',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\V_V_A_R_.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._a_n_k_r',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\_a_n_k_r.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._a_v_a_r',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\_a_v_a_r.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._b_s_l_n',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\_b_s_l_n.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._c_i_d_g',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\_c_i_d_g.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._c_m_a_p',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\_c_m_a_p.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._c_v_a_r',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\_c_v_a_r.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._c_v_t',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\_c_v_t.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._f_e_a_t',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\_f_e_a_t.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._f_p_g_m',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\_f_p_g_m.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._f_v_a_r',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\_f_v_a_r.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._g_a_s_p',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\_g_a_s_p.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._g_c_i_d',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\_g_c_i_d.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._g_l_y_f',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\_g_l_y_f.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._g_v_a_r',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\_g_v_a_r.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._h_d_m_x',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\_h_d_m_x.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._h_e_a_d',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\_h_e_a_d.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._h_h_e_a',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\_h_h_e_a.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._h_m_t_x',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\_h_m_t_x.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._k_e_r_n',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\_k_e_r_n.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._l_c_a_r',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\_l_c_a_r.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._l_o_c_a',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\_l_o_c_a.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._l_t_a_g',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\_l_t_a_g.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._m_a_x_p',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\_m_a_x_p.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._m_e_t_a',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\_m_e_t_a.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._m_o_r_t',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\_m_o_r_t.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._m_o_r_x',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\_m_o_r_x.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._n_a_m_e',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\_n_a_m_e.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._o_p_b_d',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\_o_p_b_d.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._p_o_s_t',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\_p_o_s_t.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._p_r_e_p',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\_p_r_e_p.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._p_r_o_p',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\_p_r_o_p.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._s_b_i_x',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\_s_b_i_x.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._t_r_a_k',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\_t_r_a_k.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._v_h_e_a',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\_v_h_e_a.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables._v_m_t_x',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\_v_m_t_x.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.asciiTable',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\asciiTable.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.grUtils',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\grUtils.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.otBase',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\otBase.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.otConverters',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\otConverters.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.otData',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\otData.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.otTables',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\otTables.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.otTraverse',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\otTraverse.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.sbixGlyph',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\sbixGlyph.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.sbixStrike',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\sbixStrike.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.tables.ttProgram',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\tables\\ttProgram.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.ttCollection',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\ttCollection.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.ttFont',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\ttFont.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.ttGlyphSet',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\ttGlyphSet.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.ttVisitor',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\ttVisitor.py',
+   'PYMODULE'),
+  ('fontTools.ttLib.woff2',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttLib\\woff2.py',
+   'PYMODULE'),
+  ('fontTools.ttx',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\ttx.py',
+   'PYMODULE'),
+  ('fontTools.unicode',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\unicode.py',
+   'PYMODULE'),
+  ('fontTools.unicodedata',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\unicodedata\\__init__.py',
+   'PYMODULE'),
+  ('fontTools.unicodedata.Blocks',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\unicodedata\\Blocks.py',
+   'PYMODULE'),
+  ('fontTools.unicodedata.Mirrored',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\unicodedata\\Mirrored.py',
+   'PYMODULE'),
+  ('fontTools.unicodedata.OTTags',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\unicodedata\\OTTags.py',
+   'PYMODULE'),
+  ('fontTools.unicodedata.ScriptExtensions',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\unicodedata\\ScriptExtensions.py',
+   'PYMODULE'),
+  ('fontTools.unicodedata.Scripts',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\unicodedata\\Scripts.py',
+   'PYMODULE'),
+  ('fontTools.varLib',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\varLib\\__init__.py',
+   'PYMODULE'),
+  ('fontTools.varLib.builder',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\varLib\\builder.py',
+   'PYMODULE'),
+  ('fontTools.varLib.cff',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\varLib\\cff.py',
+   'PYMODULE'),
+  ('fontTools.varLib.errors',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\varLib\\errors.py',
+   'PYMODULE'),
+  ('fontTools.varLib.featureVars',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\varLib\\featureVars.py',
+   'PYMODULE'),
+  ('fontTools.varLib.merger',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\varLib\\merger.py',
+   'PYMODULE'),
+  ('fontTools.varLib.models',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\varLib\\models.py',
+   'PYMODULE'),
+  ('fontTools.varLib.multiVarStore',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\varLib\\multiVarStore.py',
+   'PYMODULE'),
+  ('fontTools.varLib.mvar',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\varLib\\mvar.py',
+   'PYMODULE'),
+  ('fontTools.varLib.stat',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\varLib\\stat.py',
+   'PYMODULE'),
+  ('fontTools.varLib.varStore',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\fontTools\\varLib\\varStore.py',
+   'PYMODULE'),
+  ('fractions', 'C:\\Python314\\Lib\\fractions.py', 'PYMODULE'),
+  ('ftplib', 'C:\\Python314\\Lib\\ftplib.py', 'PYMODULE'),
+  ('getopt', 'C:\\Python314\\Lib\\getopt.py', 'PYMODULE'),
+  ('gettext', 'C:\\Python314\\Lib\\gettext.py', 'PYMODULE'),
+  ('glob', 'C:\\Python314\\Lib\\glob.py', 'PYMODULE'),
+  ('gzip', 'C:\\Python314\\Lib\\gzip.py', 'PYMODULE'),
+  ('hashlib', 'C:\\Python314\\Lib\\hashlib.py', 'PYMODULE'),
+  ('hmac', 'C:\\Python314\\Lib\\hmac.py', 'PYMODULE'),
+  ('html', 'C:\\Python314\\Lib\\html\\__init__.py', 'PYMODULE'),
+  ('html.entities', 'C:\\Python314\\Lib\\html\\entities.py', 'PYMODULE'),
+  ('http', 'C:\\Python314\\Lib\\http\\__init__.py', 'PYMODULE'),
+  ('http.client', 'C:\\Python314\\Lib\\http\\client.py', 'PYMODULE'),
+  ('http.cookiejar', 'C:\\Python314\\Lib\\http\\cookiejar.py', 'PYMODULE'),
+  ('http.server', 'C:\\Python314\\Lib\\http\\server.py', 'PYMODULE'),
+  ('importlib', 'C:\\Python314\\Lib\\importlib\\__init__.py', 'PYMODULE'),
+  ('importlib._abc', 'C:\\Python314\\Lib\\importlib\\_abc.py', 'PYMODULE'),
+  ('importlib._bootstrap',
+   'C:\\Python314\\Lib\\importlib\\_bootstrap.py',
+   'PYMODULE'),
+  ('importlib._bootstrap_external',
+   'C:\\Python314\\Lib\\importlib\\_bootstrap_external.py',
+   'PYMODULE'),
+  ('importlib.abc', 'C:\\Python314\\Lib\\importlib\\abc.py', 'PYMODULE'),
+  ('importlib.machinery',
+   'C:\\Python314\\Lib\\importlib\\machinery.py',
+   'PYMODULE'),
+  ('importlib.metadata',
+   'C:\\Python314\\Lib\\importlib\\metadata\\__init__.py',
+   'PYMODULE'),
+  ('importlib.metadata._adapters',
+   'C:\\Python314\\Lib\\importlib\\metadata\\_adapters.py',
+   'PYMODULE'),
+  ('importlib.metadata._collections',
+   'C:\\Python314\\Lib\\importlib\\metadata\\_collections.py',
+   'PYMODULE'),
+  ('importlib.metadata._functools',
+   'C:\\Python314\\Lib\\importlib\\metadata\\_functools.py',
+   'PYMODULE'),
+  ('importlib.metadata._itertools',
+   'C:\\Python314\\Lib\\importlib\\metadata\\_itertools.py',
+   'PYMODULE'),
+  ('importlib.metadata._meta',
+   'C:\\Python314\\Lib\\importlib\\metadata\\_meta.py',
+   'PYMODULE'),
+  ('importlib.metadata._text',
+   'C:\\Python314\\Lib\\importlib\\metadata\\_text.py',
+   'PYMODULE'),
+  ('importlib.readers',
+   'C:\\Python314\\Lib\\importlib\\readers.py',
+   'PYMODULE'),
+  ('importlib.resources',
+   'C:\\Python314\\Lib\\importlib\\resources\\__init__.py',
+   'PYMODULE'),
+  ('importlib.resources._adapters',
+   'C:\\Python314\\Lib\\importlib\\resources\\_adapters.py',
+   'PYMODULE'),
+  ('importlib.resources._common',
+   'C:\\Python314\\Lib\\importlib\\resources\\_common.py',
+   'PYMODULE'),
+  ('importlib.resources._functional',
+   'C:\\Python314\\Lib\\importlib\\resources\\_functional.py',
+   'PYMODULE'),
+  ('importlib.resources._itertools',
+   'C:\\Python314\\Lib\\importlib\\resources\\_itertools.py',
+   'PYMODULE'),
+  ('importlib.resources.abc',
+   'C:\\Python314\\Lib\\importlib\\resources\\abc.py',
+   'PYMODULE'),
+  ('importlib.resources.readers',
+   'C:\\Python314\\Lib\\importlib\\resources\\readers.py',
+   'PYMODULE'),
+  ('importlib.util', 'C:\\Python314\\Lib\\importlib\\util.py', 'PYMODULE'),
+  ('inspect', 'C:\\Python314\\Lib\\inspect.py', 'PYMODULE'),
+  ('ipaddress', 'C:\\Python314\\Lib\\ipaddress.py', 'PYMODULE'),
+  ('json', 'C:\\Python314\\Lib\\json\\__init__.py', 'PYMODULE'),
+  ('json.decoder', 'C:\\Python314\\Lib\\json\\decoder.py', 'PYMODULE'),
+  ('json.encoder', 'C:\\Python314\\Lib\\json\\encoder.py', 'PYMODULE'),
+  ('json.scanner', 'C:\\Python314\\Lib\\json\\scanner.py', 'PYMODULE'),
+  ('logging', 'C:\\Python314\\Lib\\logging\\__init__.py', 'PYMODULE'),
+  ('lxml',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\lxml\\__init__.py',
+   'PYMODULE'),
+  ('lxml.ElementInclude',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\lxml\\ElementInclude.py',
+   'PYMODULE'),
+  ('lxml.cssselect',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\lxml\\cssselect.py',
+   'PYMODULE'),
+  ('lxml.doctestcompare',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\lxml\\doctestcompare.py',
+   'PYMODULE'),
+  ('lxml.html',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\lxml\\html\\__init__.py',
+   'PYMODULE'),
+  ('lxml.html.ElementSoup',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\lxml\\html\\ElementSoup.py',
+   'PYMODULE'),
+  ('lxml.html._diffcommand',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\lxml\\html\\_diffcommand.py',
+   'PYMODULE'),
+  ('lxml.html._html5builder',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\lxml\\html\\_html5builder.py',
+   'PYMODULE'),
+  ('lxml.html._setmixin',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\lxml\\html\\_setmixin.py',
+   'PYMODULE'),
+  ('lxml.html.builder',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\lxml\\html\\builder.py',
+   'PYMODULE'),
+  ('lxml.html.clean',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\lxml\\html\\clean.py',
+   'PYMODULE'),
+  ('lxml.html.defs',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\lxml\\html\\defs.py',
+   'PYMODULE'),
+  ('lxml.html.formfill',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\lxml\\html\\formfill.py',
+   'PYMODULE'),
+  ('lxml.html.html5parser',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\lxml\\html\\html5parser.py',
+   'PYMODULE'),
+  ('lxml.html.soupparser',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\lxml\\html\\soupparser.py',
+   'PYMODULE'),
+  ('lxml.html.usedoctest',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\lxml\\html\\usedoctest.py',
+   'PYMODULE'),
+  ('lxml.includes',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\lxml\\includes\\__init__.py',
+   'PYMODULE'),
+  ('lxml.includes.extlibs',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\lxml\\includes\\extlibs\\__init__.py',
+   'PYMODULE'),
+  ('lxml.includes.libexslt',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\lxml\\includes\\libexslt\\__init__.py',
+   'PYMODULE'),
+  ('lxml.includes.libxml',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\lxml\\includes\\libxml\\__init__.py',
+   'PYMODULE'),
+  ('lxml.includes.libxslt',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\lxml\\includes\\libxslt\\__init__.py',
+   'PYMODULE'),
+  ('lxml.isoschematron',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\lxml\\isoschematron\\__init__.py',
+   'PYMODULE'),
+  ('lxml.pyclasslookup',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\lxml\\pyclasslookup.py',
+   'PYMODULE'),
+  ('lxml.usedoctest',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\lxml\\usedoctest.py',
+   'PYMODULE'),
+  ('lzma', 'C:\\Python314\\Lib\\lzma.py', 'PYMODULE'),
+  ('mimetypes', 'C:\\Python314\\Lib\\mimetypes.py', 'PYMODULE'),
+  ('multiprocessing',
+   'C:\\Python314\\Lib\\multiprocessing\\__init__.py',
+   'PYMODULE'),
+  ('multiprocessing.connection',
+   'C:\\Python314\\Lib\\multiprocessing\\connection.py',
+   'PYMODULE'),
+  ('multiprocessing.context',
+   'C:\\Python314\\Lib\\multiprocessing\\context.py',
+   'PYMODULE'),
+  ('multiprocessing.dummy',
+   'C:\\Python314\\Lib\\multiprocessing\\dummy\\__init__.py',
+   'PYMODULE'),
+  ('multiprocessing.dummy.connection',
+   'C:\\Python314\\Lib\\multiprocessing\\dummy\\connection.py',
+   'PYMODULE'),
+  ('multiprocessing.forkserver',
+   'C:\\Python314\\Lib\\multiprocessing\\forkserver.py',
+   'PYMODULE'),
+  ('multiprocessing.heap',
+   'C:\\Python314\\Lib\\multiprocessing\\heap.py',
+   'PYMODULE'),
+  ('multiprocessing.managers',
+   'C:\\Python314\\Lib\\multiprocessing\\managers.py',
+   'PYMODULE'),
+  ('multiprocessing.pool',
+   'C:\\Python314\\Lib\\multiprocessing\\pool.py',
+   'PYMODULE'),
+  ('multiprocessing.popen_fork',
+   'C:\\Python314\\Lib\\multiprocessing\\popen_fork.py',
+   'PYMODULE'),
+  ('multiprocessing.popen_forkserver',
+   'C:\\Python314\\Lib\\multiprocessing\\popen_forkserver.py',
+   'PYMODULE'),
+  ('multiprocessing.popen_spawn_posix',
+   'C:\\Python314\\Lib\\multiprocessing\\popen_spawn_posix.py',
+   'PYMODULE'),
+  ('multiprocessing.popen_spawn_win32',
+   'C:\\Python314\\Lib\\multiprocessing\\popen_spawn_win32.py',
+   'PYMODULE'),
+  ('multiprocessing.process',
+   'C:\\Python314\\Lib\\multiprocessing\\process.py',
+   'PYMODULE'),
+  ('multiprocessing.queues',
+   'C:\\Python314\\Lib\\multiprocessing\\queues.py',
+   'PYMODULE'),
+  ('multiprocessing.reduction',
+   'C:\\Python314\\Lib\\multiprocessing\\reduction.py',
+   'PYMODULE'),
+  ('multiprocessing.resource_sharer',
+   'C:\\Python314\\Lib\\multiprocessing\\resource_sharer.py',
+   'PYMODULE'),
+  ('multiprocessing.resource_tracker',
+   'C:\\Python314\\Lib\\multiprocessing\\resource_tracker.py',
+   'PYMODULE'),
+  ('multiprocessing.shared_memory',
+   'C:\\Python314\\Lib\\multiprocessing\\shared_memory.py',
+   'PYMODULE'),
+  ('multiprocessing.sharedctypes',
+   'C:\\Python314\\Lib\\multiprocessing\\sharedctypes.py',
+   'PYMODULE'),
+  ('multiprocessing.spawn',
+   'C:\\Python314\\Lib\\multiprocessing\\spawn.py',
+   'PYMODULE'),
+  ('multiprocessing.synchronize',
+   'C:\\Python314\\Lib\\multiprocessing\\synchronize.py',
+   'PYMODULE'),
+  ('multiprocessing.util',
+   'C:\\Python314\\Lib\\multiprocessing\\util.py',
+   'PYMODULE'),
+  ('netrc', 'C:\\Python314\\Lib\\netrc.py', 'PYMODULE'),
+  ('numbers', 'C:\\Python314\\Lib\\numbers.py', 'PYMODULE'),
+  ('numpy',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\__init__.py',
+   'PYMODULE'),
+  ('numpy.__config__',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\__config__.py',
+   'PYMODULE'),
+  ('numpy._array_api_info',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_array_api_info.py',
+   'PYMODULE'),
+  ('numpy._core',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\__init__.py',
+   'PYMODULE'),
+  ('numpy._core._add_newdocs',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\_add_newdocs.py',
+   'PYMODULE'),
+  ('numpy._core._add_newdocs_scalars',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\_add_newdocs_scalars.py',
+   'PYMODULE'),
+  ('numpy._core._asarray',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\_asarray.py',
+   'PYMODULE'),
+  ('numpy._core._dtype',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\_dtype.py',
+   'PYMODULE'),
+  ('numpy._core._dtype_ctypes',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\_dtype_ctypes.py',
+   'PYMODULE'),
+  ('numpy._core._exceptions',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\_exceptions.py',
+   'PYMODULE'),
+  ('numpy._core._internal',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\_internal.py',
+   'PYMODULE'),
+  ('numpy._core._methods',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\_methods.py',
+   'PYMODULE'),
+  ('numpy._core._string_helpers',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\_string_helpers.py',
+   'PYMODULE'),
+  ('numpy._core._type_aliases',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\_type_aliases.py',
+   'PYMODULE'),
+  ('numpy._core._ufunc_config',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\_ufunc_config.py',
+   'PYMODULE'),
+  ('numpy._core.arrayprint',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\arrayprint.py',
+   'PYMODULE'),
+  ('numpy._core.defchararray',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\defchararray.py',
+   'PYMODULE'),
+  ('numpy._core.einsumfunc',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\einsumfunc.py',
+   'PYMODULE'),
+  ('numpy._core.fromnumeric',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\fromnumeric.py',
+   'PYMODULE'),
+  ('numpy._core.function_base',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\function_base.py',
+   'PYMODULE'),
+  ('numpy._core.getlimits',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\getlimits.py',
+   'PYMODULE'),
+  ('numpy._core.memmap',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\memmap.py',
+   'PYMODULE'),
+  ('numpy._core.multiarray',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\multiarray.py',
+   'PYMODULE'),
+  ('numpy._core.numeric',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\numeric.py',
+   'PYMODULE'),
+  ('numpy._core.numerictypes',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\numerictypes.py',
+   'PYMODULE'),
+  ('numpy._core.overrides',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\overrides.py',
+   'PYMODULE'),
+  ('numpy._core.printoptions',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\printoptions.py',
+   'PYMODULE'),
+  ('numpy._core.records',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\records.py',
+   'PYMODULE'),
+  ('numpy._core.shape_base',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\shape_base.py',
+   'PYMODULE'),
+  ('numpy._core.strings',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\strings.py',
+   'PYMODULE'),
+  ('numpy._core.umath',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_core\\umath.py',
+   'PYMODULE'),
+  ('numpy._distributor_init',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_distributor_init.py',
+   'PYMODULE'),
+  ('numpy._expired_attrs_2_0',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_expired_attrs_2_0.py',
+   'PYMODULE'),
+  ('numpy._globals',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_globals.py',
+   'PYMODULE'),
+  ('numpy._pytesttester',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_pytesttester.py',
+   'PYMODULE'),
+  ('numpy._typing',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_typing\\__init__.py',
+   'PYMODULE'),
+  ('numpy._typing._add_docstring',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_typing\\_add_docstring.py',
+   'PYMODULE'),
+  ('numpy._typing._array_like',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_typing\\_array_like.py',
+   'PYMODULE'),
+  ('numpy._typing._char_codes',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_typing\\_char_codes.py',
+   'PYMODULE'),
+  ('numpy._typing._dtype_like',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_typing\\_dtype_like.py',
+   'PYMODULE'),
+  ('numpy._typing._nbit',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_typing\\_nbit.py',
+   'PYMODULE'),
+  ('numpy._typing._nbit_base',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_typing\\_nbit_base.py',
+   'PYMODULE'),
+  ('numpy._typing._nested_sequence',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_typing\\_nested_sequence.py',
+   'PYMODULE'),
+  ('numpy._typing._scalars',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_typing\\_scalars.py',
+   'PYMODULE'),
+  ('numpy._typing._shape',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_typing\\_shape.py',
+   'PYMODULE'),
+  ('numpy._typing._ufunc',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_typing\\_ufunc.py',
+   'PYMODULE'),
+  ('numpy._utils',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_utils\\__init__.py',
+   'PYMODULE'),
+  ('numpy._utils._convertions',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_utils\\_convertions.py',
+   'PYMODULE'),
+  ('numpy._utils._inspect',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\_utils\\_inspect.py',
+   'PYMODULE'),
+  ('numpy.char',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\char\\__init__.py',
+   'PYMODULE'),
+  ('numpy.core',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\core\\__init__.py',
+   'PYMODULE'),
+  ('numpy.core._utils',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\core\\_utils.py',
+   'PYMODULE'),
+  ('numpy.core.multiarray',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\core\\multiarray.py',
+   'PYMODULE'),
+  ('numpy.ctypeslib',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\ctypeslib\\__init__.py',
+   'PYMODULE'),
+  ('numpy.ctypeslib._ctypeslib',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\ctypeslib\\_ctypeslib.py',
+   'PYMODULE'),
+  ('numpy.dtypes',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\dtypes.py',
+   'PYMODULE'),
+  ('numpy.exceptions',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\exceptions.py',
+   'PYMODULE'),
+  ('numpy.f2py',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\f2py\\__init__.py',
+   'PYMODULE'),
+  ('numpy.f2py.__version__',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\f2py\\__version__.py',
+   'PYMODULE'),
+  ('numpy.f2py._backends',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\f2py\\_backends\\__init__.py',
+   'PYMODULE'),
+  ('numpy.f2py._backends._backend',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\f2py\\_backends\\_backend.py',
+   'PYMODULE'),
+  ('numpy.f2py._backends._distutils',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\f2py\\_backends\\_distutils.py',
+   'PYMODULE'),
+  ('numpy.f2py._backends._meson',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\f2py\\_backends\\_meson.py',
+   'PYMODULE'),
+  ('numpy.f2py._isocbind',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\f2py\\_isocbind.py',
+   'PYMODULE'),
+  ('numpy.f2py.auxfuncs',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\f2py\\auxfuncs.py',
+   'PYMODULE'),
+  ('numpy.f2py.capi_maps',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\f2py\\capi_maps.py',
+   'PYMODULE'),
+  ('numpy.f2py.cb_rules',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\f2py\\cb_rules.py',
+   'PYMODULE'),
+  ('numpy.f2py.cfuncs',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\f2py\\cfuncs.py',
+   'PYMODULE'),
+  ('numpy.f2py.common_rules',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\f2py\\common_rules.py',
+   'PYMODULE'),
+  ('numpy.f2py.crackfortran',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\f2py\\crackfortran.py',
+   'PYMODULE'),
+  ('numpy.f2py.diagnose',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\f2py\\diagnose.py',
+   'PYMODULE'),
+  ('numpy.f2py.f2py2e',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\f2py\\f2py2e.py',
+   'PYMODULE'),
+  ('numpy.f2py.f90mod_rules',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\f2py\\f90mod_rules.py',
+   'PYMODULE'),
+  ('numpy.f2py.func2subr',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\f2py\\func2subr.py',
+   'PYMODULE'),
+  ('numpy.f2py.rules',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\f2py\\rules.py',
+   'PYMODULE'),
+  ('numpy.f2py.symbolic',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\f2py\\symbolic.py',
+   'PYMODULE'),
+  ('numpy.f2py.use_rules',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\f2py\\use_rules.py',
+   'PYMODULE'),
+  ('numpy.fft',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\fft\\__init__.py',
+   'PYMODULE'),
+  ('numpy.fft._helper',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\fft\\_helper.py',
+   'PYMODULE'),
+  ('numpy.fft._pocketfft',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\fft\\_pocketfft.py',
+   'PYMODULE'),
+  ('numpy.lib',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\__init__.py',
+   'PYMODULE'),
+  ('numpy.lib._array_utils_impl',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\_array_utils_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._arraypad_impl',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\_arraypad_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._arraysetops_impl',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\_arraysetops_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._arrayterator_impl',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\_arrayterator_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._datasource',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\_datasource.py',
+   'PYMODULE'),
+  ('numpy.lib._format_impl',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\_format_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._function_base_impl',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\_function_base_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._histograms_impl',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\_histograms_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._index_tricks_impl',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\_index_tricks_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._iotools',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\_iotools.py',
+   'PYMODULE'),
+  ('numpy.lib._nanfunctions_impl',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\_nanfunctions_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._npyio_impl',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\_npyio_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._polynomial_impl',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\_polynomial_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._scimath_impl',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\_scimath_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._shape_base_impl',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\_shape_base_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._stride_tricks_impl',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\_stride_tricks_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._twodim_base_impl',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\_twodim_base_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._type_check_impl',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\_type_check_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._ufunclike_impl',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\_ufunclike_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._utils_impl',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\_utils_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._version',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\_version.py',
+   'PYMODULE'),
+  ('numpy.lib.array_utils',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\array_utils.py',
+   'PYMODULE'),
+  ('numpy.lib.format',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\format.py',
+   'PYMODULE'),
+  ('numpy.lib.introspect',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\introspect.py',
+   'PYMODULE'),
+  ('numpy.lib.mixins',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\mixins.py',
+   'PYMODULE'),
+  ('numpy.lib.npyio',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\npyio.py',
+   'PYMODULE'),
+  ('numpy.lib.recfunctions',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\recfunctions.py',
+   'PYMODULE'),
+  ('numpy.lib.scimath',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\scimath.py',
+   'PYMODULE'),
+  ('numpy.lib.stride_tricks',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\lib\\stride_tricks.py',
+   'PYMODULE'),
+  ('numpy.linalg',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\linalg\\__init__.py',
+   'PYMODULE'),
+  ('numpy.linalg._linalg',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\linalg\\_linalg.py',
+   'PYMODULE'),
+  ('numpy.ma',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\ma\\__init__.py',
+   'PYMODULE'),
+  ('numpy.ma.core',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\ma\\core.py',
+   'PYMODULE'),
+  ('numpy.ma.extras',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\ma\\extras.py',
+   'PYMODULE'),
+  ('numpy.ma.mrecords',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\ma\\mrecords.py',
+   'PYMODULE'),
+  ('numpy.matlib',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\matlib.py',
+   'PYMODULE'),
+  ('numpy.matrixlib',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\matrixlib\\__init__.py',
+   'PYMODULE'),
+  ('numpy.matrixlib.defmatrix',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\matrixlib\\defmatrix.py',
+   'PYMODULE'),
+  ('numpy.polynomial',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\polynomial\\__init__.py',
+   'PYMODULE'),
+  ('numpy.polynomial._polybase',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\polynomial\\_polybase.py',
+   'PYMODULE'),
+  ('numpy.polynomial.chebyshev',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\polynomial\\chebyshev.py',
+   'PYMODULE'),
+  ('numpy.polynomial.hermite',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\polynomial\\hermite.py',
+   'PYMODULE'),
+  ('numpy.polynomial.hermite_e',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\polynomial\\hermite_e.py',
+   'PYMODULE'),
+  ('numpy.polynomial.laguerre',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\polynomial\\laguerre.py',
+   'PYMODULE'),
+  ('numpy.polynomial.legendre',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\polynomial\\legendre.py',
+   'PYMODULE'),
+  ('numpy.polynomial.polynomial',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\polynomial\\polynomial.py',
+   'PYMODULE'),
+  ('numpy.polynomial.polyutils',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\polynomial\\polyutils.py',
+   'PYMODULE'),
+  ('numpy.random',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\random\\__init__.py',
+   'PYMODULE'),
+  ('numpy.random._pickle',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\random\\_pickle.py',
+   'PYMODULE'),
+  ('numpy.rec',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\rec\\__init__.py',
+   'PYMODULE'),
+  ('numpy.strings',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\strings\\__init__.py',
+   'PYMODULE'),
+  ('numpy.testing',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\testing\\__init__.py',
+   'PYMODULE'),
+  ('numpy.testing._private',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\testing\\_private\\__init__.py',
+   'PYMODULE'),
+  ('numpy.testing._private.extbuild',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\testing\\_private\\extbuild.py',
+   'PYMODULE'),
+  ('numpy.testing._private.utils',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\testing\\_private\\utils.py',
+   'PYMODULE'),
+  ('numpy.testing.overrides',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\testing\\overrides.py',
+   'PYMODULE'),
+  ('numpy.typing',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\typing\\__init__.py',
+   'PYMODULE'),
+  ('numpy.version',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy\\version.py',
+   'PYMODULE'),
+  ('opcode', 'C:\\Python314\\Lib\\opcode.py', 'PYMODULE'),
+  ('optparse', 'C:\\Python314\\Lib\\optparse.py', 'PYMODULE'),
+  ('packaging',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\packaging\\__init__.py',
+   'PYMODULE'),
+  ('packaging.version',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\packaging\\version.py',
+   'PYMODULE'),
+  ('pathlib', 'C:\\Python314\\Lib\\pathlib\\__init__.py', 'PYMODULE'),
+  ('pathlib._os', 'C:\\Python314\\Lib\\pathlib\\_os.py', 'PYMODULE'),
+  ('pdb', 'C:\\Python314\\Lib\\pdb.py', 'PYMODULE'),
+  ('pickle', 'C:\\Python314\\Lib\\pickle.py', 'PYMODULE'),
+  ('pkgutil', 'C:\\Python314\\Lib\\pkgutil.py', 'PYMODULE'),
+  ('platform', 'C:\\Python314\\Lib\\platform.py', 'PYMODULE'),
+  ('pprint', 'C:\\Python314\\Lib\\pprint.py', 'PYMODULE'),
+  ('pptx',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\__init__.py',
+   'PYMODULE'),
+  ('pptx.action',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\action.py',
+   'PYMODULE'),
+  ('pptx.api',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\api.py',
+   'PYMODULE'),
+  ('pptx.chart',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\chart\\__init__.py',
+   'PYMODULE'),
+  ('pptx.chart.axis',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\chart\\axis.py',
+   'PYMODULE'),
+  ('pptx.chart.category',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\chart\\category.py',
+   'PYMODULE'),
+  ('pptx.chart.chart',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\chart\\chart.py',
+   'PYMODULE'),
+  ('pptx.chart.data',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\chart\\data.py',
+   'PYMODULE'),
+  ('pptx.chart.datalabel',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\chart\\datalabel.py',
+   'PYMODULE'),
+  ('pptx.chart.legend',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\chart\\legend.py',
+   'PYMODULE'),
+  ('pptx.chart.marker',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\chart\\marker.py',
+   'PYMODULE'),
+  ('pptx.chart.plot',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\chart\\plot.py',
+   'PYMODULE'),
+  ('pptx.chart.point',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\chart\\point.py',
+   'PYMODULE'),
+  ('pptx.chart.series',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\chart\\series.py',
+   'PYMODULE'),
+  ('pptx.chart.xlsx',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\chart\\xlsx.py',
+   'PYMODULE'),
+  ('pptx.chart.xmlwriter',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\chart\\xmlwriter.py',
+   'PYMODULE'),
+  ('pptx.dml',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\dml\\__init__.py',
+   'PYMODULE'),
+  ('pptx.dml.chtfmt',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\dml\\chtfmt.py',
+   'PYMODULE'),
+  ('pptx.dml.color',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\dml\\color.py',
+   'PYMODULE'),
+  ('pptx.dml.effect',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\dml\\effect.py',
+   'PYMODULE'),
+  ('pptx.dml.fill',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\dml\\fill.py',
+   'PYMODULE'),
+  ('pptx.dml.line',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\dml\\line.py',
+   'PYMODULE'),
+  ('pptx.enum',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\enum\\__init__.py',
+   'PYMODULE'),
+  ('pptx.enum.action',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\enum\\action.py',
+   'PYMODULE'),
+  ('pptx.enum.base',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\enum\\base.py',
+   'PYMODULE'),
+  ('pptx.enum.chart',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\enum\\chart.py',
+   'PYMODULE'),
+  ('pptx.enum.dml',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\enum\\dml.py',
+   'PYMODULE'),
+  ('pptx.enum.lang',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\enum\\lang.py',
+   'PYMODULE'),
+  ('pptx.enum.shapes',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\enum\\shapes.py',
+   'PYMODULE'),
+  ('pptx.enum.text',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\enum\\text.py',
+   'PYMODULE'),
+  ('pptx.exc',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\exc.py',
+   'PYMODULE'),
+  ('pptx.media',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\media.py',
+   'PYMODULE'),
+  ('pptx.opc',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\opc\\__init__.py',
+   'PYMODULE'),
+  ('pptx.opc.constants',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\opc\\constants.py',
+   'PYMODULE'),
+  ('pptx.opc.oxml',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\opc\\oxml.py',
+   'PYMODULE'),
+  ('pptx.opc.package',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\opc\\package.py',
+   'PYMODULE'),
+  ('pptx.opc.packuri',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\opc\\packuri.py',
+   'PYMODULE'),
+  ('pptx.opc.serialized',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\opc\\serialized.py',
+   'PYMODULE'),
+  ('pptx.opc.shared',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\opc\\shared.py',
+   'PYMODULE'),
+  ('pptx.opc.spec',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\opc\\spec.py',
+   'PYMODULE'),
+  ('pptx.oxml',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\oxml\\__init__.py',
+   'PYMODULE'),
+  ('pptx.oxml.action',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\oxml\\action.py',
+   'PYMODULE'),
+  ('pptx.oxml.chart',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\oxml\\chart\\__init__.py',
+   'PYMODULE'),
+  ('pptx.oxml.chart.axis',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\oxml\\chart\\axis.py',
+   'PYMODULE'),
+  ('pptx.oxml.chart.chart',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\oxml\\chart\\chart.py',
+   'PYMODULE'),
+  ('pptx.oxml.chart.datalabel',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\oxml\\chart\\datalabel.py',
+   'PYMODULE'),
+  ('pptx.oxml.chart.legend',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\oxml\\chart\\legend.py',
+   'PYMODULE'),
+  ('pptx.oxml.chart.marker',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\oxml\\chart\\marker.py',
+   'PYMODULE'),
+  ('pptx.oxml.chart.plot',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\oxml\\chart\\plot.py',
+   'PYMODULE'),
+  ('pptx.oxml.chart.series',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\oxml\\chart\\series.py',
+   'PYMODULE'),
+  ('pptx.oxml.chart.shared',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\oxml\\chart\\shared.py',
+   'PYMODULE'),
+  ('pptx.oxml.coreprops',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\oxml\\coreprops.py',
+   'PYMODULE'),
+  ('pptx.oxml.dml',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\oxml\\dml\\__init__.py',
+   'PYMODULE'),
+  ('pptx.oxml.dml.color',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\oxml\\dml\\color.py',
+   'PYMODULE'),
+  ('pptx.oxml.dml.fill',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\oxml\\dml\\fill.py',
+   'PYMODULE'),
+  ('pptx.oxml.dml.line',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\oxml\\dml\\line.py',
+   'PYMODULE'),
+  ('pptx.oxml.ns',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\oxml\\ns.py',
+   'PYMODULE'),
+  ('pptx.oxml.presentation',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\oxml\\presentation.py',
+   'PYMODULE'),
+  ('pptx.oxml.shapes',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\oxml\\shapes\\__init__.py',
+   'PYMODULE'),
+  ('pptx.oxml.shapes.autoshape',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\oxml\\shapes\\autoshape.py',
+   'PYMODULE'),
+  ('pptx.oxml.shapes.connector',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\oxml\\shapes\\connector.py',
+   'PYMODULE'),
+  ('pptx.oxml.shapes.graphfrm',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\oxml\\shapes\\graphfrm.py',
+   'PYMODULE'),
+  ('pptx.oxml.shapes.groupshape',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\oxml\\shapes\\groupshape.py',
+   'PYMODULE'),
+  ('pptx.oxml.shapes.picture',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\oxml\\shapes\\picture.py',
+   'PYMODULE'),
+  ('pptx.oxml.shapes.shared',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\oxml\\shapes\\shared.py',
+   'PYMODULE'),
+  ('pptx.oxml.simpletypes',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\oxml\\simpletypes.py',
+   'PYMODULE'),
+  ('pptx.oxml.slide',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\oxml\\slide.py',
+   'PYMODULE'),
+  ('pptx.oxml.table',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\oxml\\table.py',
+   'PYMODULE'),
+  ('pptx.oxml.text',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\oxml\\text.py',
+   'PYMODULE'),
+  ('pptx.oxml.theme',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\oxml\\theme.py',
+   'PYMODULE'),
+  ('pptx.oxml.xmlchemy',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\oxml\\xmlchemy.py',
+   'PYMODULE'),
+  ('pptx.package',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\package.py',
+   'PYMODULE'),
+  ('pptx.parts',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\parts\\__init__.py',
+   'PYMODULE'),
+  ('pptx.parts.chart',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\parts\\chart.py',
+   'PYMODULE'),
+  ('pptx.parts.coreprops',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\parts\\coreprops.py',
+   'PYMODULE'),
+  ('pptx.parts.embeddedpackage',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\parts\\embeddedpackage.py',
+   'PYMODULE'),
+  ('pptx.parts.image',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\parts\\image.py',
+   'PYMODULE'),
+  ('pptx.parts.media',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\parts\\media.py',
+   'PYMODULE'),
+  ('pptx.parts.presentation',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\parts\\presentation.py',
+   'PYMODULE'),
+  ('pptx.parts.slide',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\parts\\slide.py',
+   'PYMODULE'),
+  ('pptx.presentation',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\presentation.py',
+   'PYMODULE'),
+  ('pptx.shapes',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\shapes\\__init__.py',
+   'PYMODULE'),
+  ('pptx.shapes.autoshape',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\shapes\\autoshape.py',
+   'PYMODULE'),
+  ('pptx.shapes.base',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\shapes\\base.py',
+   'PYMODULE'),
+  ('pptx.shapes.connector',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\shapes\\connector.py',
+   'PYMODULE'),
+  ('pptx.shapes.freeform',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\shapes\\freeform.py',
+   'PYMODULE'),
+  ('pptx.shapes.graphfrm',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\shapes\\graphfrm.py',
+   'PYMODULE'),
+  ('pptx.shapes.group',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\shapes\\group.py',
+   'PYMODULE'),
+  ('pptx.shapes.picture',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\shapes\\picture.py',
+   'PYMODULE'),
+  ('pptx.shapes.placeholder',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\shapes\\placeholder.py',
+   'PYMODULE'),
+  ('pptx.shapes.shapetree',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\shapes\\shapetree.py',
+   'PYMODULE'),
+  ('pptx.shared',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\shared.py',
+   'PYMODULE'),
+  ('pptx.slide',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\slide.py',
+   'PYMODULE'),
+  ('pptx.spec',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\spec.py',
+   'PYMODULE'),
+  ('pptx.table',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\table.py',
+   'PYMODULE'),
+  ('pptx.text',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\text\\__init__.py',
+   'PYMODULE'),
+  ('pptx.text.fonts',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\text\\fonts.py',
+   'PYMODULE'),
+  ('pptx.text.layout',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\text\\layout.py',
+   'PYMODULE'),
+  ('pptx.text.text',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\text\\text.py',
+   'PYMODULE'),
+  ('pptx.types',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\types.py',
+   'PYMODULE'),
+  ('pptx.util',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pptx\\util.py',
+   'PYMODULE'),
+  ('py_compile', 'C:\\Python314\\Lib\\py_compile.py', 'PYMODULE'),
+  ('pydoc', 'C:\\Python314\\Lib\\pydoc.py', 'PYMODULE'),
+  ('pydoc_data', 'C:\\Python314\\Lib\\pydoc_data\\__init__.py', 'PYMODULE'),
+  ('pydoc_data.topics',
+   'C:\\Python314\\Lib\\pydoc_data\\topics.py',
+   'PYMODULE'),
+  ('pymupdf',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pymupdf\\__init__.py',
+   'PYMODULE'),
+  ('pymupdf._apply_pages',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pymupdf\\_apply_pages.py',
+   'PYMODULE'),
+  ('pymupdf._build',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pymupdf\\_build.py',
+   'PYMODULE'),
+  ('pymupdf._wxcolors',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pymupdf\\_wxcolors.py',
+   'PYMODULE'),
+  ('pymupdf.extra',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pymupdf\\extra.py',
+   'PYMODULE'),
+  ('pymupdf.mupdf',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pymupdf\\mupdf.py',
+   'PYMODULE'),
+  ('pymupdf.pymupdf',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pymupdf\\pymupdf.py',
+   'PYMODULE'),
+  ('pymupdf.table',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pymupdf\\table.py',
+   'PYMODULE'),
+  ('pymupdf.utils',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pymupdf\\utils.py',
+   'PYMODULE'),
+  ('pythoncom',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\pythoncom.py',
+   'PYMODULE'),
+  ('pywin',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\Pythonwin\\pywin\\__init__.py',
+   'PYMODULE'),
+  ('pywin.dialogs',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\Pythonwin\\pywin\\dialogs\\__init__.py',
+   'PYMODULE'),
+  ('pywin.dialogs.list',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\Pythonwin\\pywin\\dialogs\\list.py',
+   'PYMODULE'),
+  ('pywin.dialogs.status',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\Pythonwin\\pywin\\dialogs\\status.py',
+   'PYMODULE'),
+  ('pywin.mfc',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\Pythonwin\\pywin\\mfc\\__init__.py',
+   'PYMODULE'),
+  ('pywin.mfc.dialog',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\Pythonwin\\pywin\\mfc\\dialog.py',
+   'PYMODULE'),
+  ('pywin.mfc.object',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\Pythonwin\\pywin\\mfc\\object.py',
+   'PYMODULE'),
+  ('pywin.mfc.thread',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\Pythonwin\\pywin\\mfc\\thread.py',
+   'PYMODULE'),
+  ('pywin.mfc.window',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\Pythonwin\\pywin\\mfc\\window.py',
+   'PYMODULE'),
+  ('pywin32_system32', '-', 'PYMODULE'),
+  ('pywintypes',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\win32\\lib\\pywintypes.py',
+   'PYMODULE'),
+  ('queue', 'C:\\Python314\\Lib\\queue.py', 'PYMODULE'),
+  ('quopri', 'C:\\Python314\\Lib\\quopri.py', 'PYMODULE'),
+  ('random', 'C:\\Python314\\Lib\\random.py', 'PYMODULE'),
+  ('rlcompleter', 'C:\\Python314\\Lib\\rlcompleter.py', 'PYMODULE'),
+  ('runpy', 'C:\\Python314\\Lib\\runpy.py', 'PYMODULE'),
+  ('secrets', 'C:\\Python314\\Lib\\secrets.py', 'PYMODULE'),
+  ('selectors', 'C:\\Python314\\Lib\\selectors.py', 'PYMODULE'),
+  ('shlex', 'C:\\Python314\\Lib\\shlex.py', 'PYMODULE'),
+  ('shutil', 'C:\\Python314\\Lib\\shutil.py', 'PYMODULE'),
+  ('signal', 'C:\\Python314\\Lib\\signal.py', 'PYMODULE'),
+  ('socket', 'C:\\Python314\\Lib\\socket.py', 'PYMODULE'),
+  ('socketserver', 'C:\\Python314\\Lib\\socketserver.py', 'PYMODULE'),
+  ('ssl', 'C:\\Python314\\Lib\\ssl.py', 'PYMODULE'),
+  ('statistics', 'C:\\Python314\\Lib\\statistics.py', 'PYMODULE'),
+  ('string', 'C:\\Python314\\Lib\\string\\__init__.py', 'PYMODULE'),
+  ('stringprep', 'C:\\Python314\\Lib\\stringprep.py', 'PYMODULE'),
+  ('subprocess', 'C:\\Python314\\Lib\\subprocess.py', 'PYMODULE'),
+  ('sysconfig', 'C:\\Python314\\Lib\\sysconfig\\__init__.py', 'PYMODULE'),
+  ('tarfile', 'C:\\Python314\\Lib\\tarfile.py', 'PYMODULE'),
+  ('tempfile', 'C:\\Python314\\Lib\\tempfile.py', 'PYMODULE'),
+  ('textwrap', 'C:\\Python314\\Lib\\textwrap.py', 'PYMODULE'),
+  ('threading', 'C:\\Python314\\Lib\\threading.py', 'PYMODULE'),
+  ('timeit', 'C:\\Python314\\Lib\\timeit.py', 'PYMODULE'),
+  ('tkinter', 'C:\\Python314\\Lib\\tkinter\\__init__.py', 'PYMODULE'),
+  ('tkinter.commondialog',
+   'C:\\Python314\\Lib\\tkinter\\commondialog.py',
+   'PYMODULE'),
+  ('tkinter.constants',
+   'C:\\Python314\\Lib\\tkinter\\constants.py',
+   'PYMODULE'),
+  ('tkinter.dialog', 'C:\\Python314\\Lib\\tkinter\\dialog.py', 'PYMODULE'),
+  ('tkinter.filedialog',
+   'C:\\Python314\\Lib\\tkinter\\filedialog.py',
+   'PYMODULE'),
+  ('tkinter.font', 'C:\\Python314\\Lib\\tkinter\\font.py', 'PYMODULE'),
+  ('tkinter.messagebox',
+   'C:\\Python314\\Lib\\tkinter\\messagebox.py',
+   'PYMODULE'),
+  ('tkinter.simpledialog',
+   'C:\\Python314\\Lib\\tkinter\\simpledialog.py',
+   'PYMODULE'),
+  ('tkinter.ttk', 'C:\\Python314\\Lib\\tkinter\\ttk.py', 'PYMODULE'),
+  ('token', 'C:\\Python314\\Lib\\token.py', 'PYMODULE'),
+  ('tokenize', 'C:\\Python314\\Lib\\tokenize.py', 'PYMODULE'),
+  ('tracemalloc', 'C:\\Python314\\Lib\\tracemalloc.py', 'PYMODULE'),
+  ('tty', 'C:\\Python314\\Lib\\tty.py', 'PYMODULE'),
+  ('typing', 'C:\\Python314\\Lib\\typing.py', 'PYMODULE'),
+  ('typing_extensions',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\typing_extensions.py',
+   'PYMODULE'),
+  ('ui',
+   'C:\\Users\\ROYAL  COMPUTERS\\Desktop\\Quick Tools\\ui\\__init__.py',
+   'PYMODULE'),
+  ('ui.tabs',
+   'C:\\Users\\ROYAL  COMPUTERS\\Desktop\\Quick Tools\\ui\\tabs.py',
+   'PYMODULE'),
+  ('unittest', 'C:\\Python314\\Lib\\unittest\\__init__.py', 'PYMODULE'),
+  ('unittest._log', 'C:\\Python314\\Lib\\unittest\\_log.py', 'PYMODULE'),
+  ('unittest.async_case',
+   'C:\\Python314\\Lib\\unittest\\async_case.py',
+   'PYMODULE'),
+  ('unittest.case', 'C:\\Python314\\Lib\\unittest\\case.py', 'PYMODULE'),
+  ('unittest.loader', 'C:\\Python314\\Lib\\unittest\\loader.py', 'PYMODULE'),
+  ('unittest.main', 'C:\\Python314\\Lib\\unittest\\main.py', 'PYMODULE'),
+  ('unittest.result', 'C:\\Python314\\Lib\\unittest\\result.py', 'PYMODULE'),
+  ('unittest.runner', 'C:\\Python314\\Lib\\unittest\\runner.py', 'PYMODULE'),
+  ('unittest.signals', 'C:\\Python314\\Lib\\unittest\\signals.py', 'PYMODULE'),
+  ('unittest.suite', 'C:\\Python314\\Lib\\unittest\\suite.py', 'PYMODULE'),
+  ('unittest.util', 'C:\\Python314\\Lib\\unittest\\util.py', 'PYMODULE'),
+  ('urllib', 'C:\\Python314\\Lib\\urllib\\__init__.py', 'PYMODULE'),
+  ('urllib.error', 'C:\\Python314\\Lib\\urllib\\error.py', 'PYMODULE'),
+  ('urllib.parse', 'C:\\Python314\\Lib\\urllib\\parse.py', 'PYMODULE'),
+  ('urllib.request', 'C:\\Python314\\Lib\\urllib\\request.py', 'PYMODULE'),
+  ('urllib.response', 'C:\\Python314\\Lib\\urllib\\response.py', 'PYMODULE'),
+  ('webbrowser', 'C:\\Python314\\Lib\\webbrowser.py', 'PYMODULE'),
+  ('win32com',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\win32com\\__init__.py',
+   'PYMODULE'),
+  ('win32com.client',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\win32com\\client\\__init__.py',
+   'PYMODULE'),
+  ('win32com.client.CLSIDToClass',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\win32com\\client\\CLSIDToClass.py',
+   'PYMODULE'),
+  ('win32com.client.build',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\win32com\\client\\build.py',
+   'PYMODULE'),
+  ('win32com.client.dynamic',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\win32com\\client\\dynamic.py',
+   'PYMODULE'),
+  ('win32com.client.gencache',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\win32com\\client\\gencache.py',
+   'PYMODULE'),
+  ('win32com.client.genpy',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\win32com\\client\\genpy.py',
+   'PYMODULE'),
+  ('win32com.client.makepy',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\win32com\\client\\makepy.py',
+   'PYMODULE'),
+  ('win32com.client.selecttlb',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\win32com\\client\\selecttlb.py',
+   'PYMODULE'),
+  ('win32com.client.util',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\win32com\\client\\util.py',
+   'PYMODULE'),
+  ('win32com.server',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\win32com\\server\\__init__.py',
+   'PYMODULE'),
+  ('win32com.server.dispatcher',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\win32com\\server\\dispatcher.py',
+   'PYMODULE'),
+  ('win32com.server.exception',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\win32com\\server\\exception.py',
+   'PYMODULE'),
+  ('win32com.server.policy',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\win32com\\server\\policy.py',
+   'PYMODULE'),
+  ('win32com.server.util',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\win32com\\server\\util.py',
+   'PYMODULE'),
+  ('win32com.universal',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\win32com\\universal.py',
+   'PYMODULE'),
+  ('win32com.util',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\win32com\\util.py',
+   'PYMODULE'),
+  ('win32con',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\win32\\lib\\win32con.py',
+   'PYMODULE'),
+  ('win32traceutil',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\win32\\lib\\win32traceutil.py',
+   'PYMODULE'),
+  ('winerror',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\win32\\lib\\winerror.py',
+   'PYMODULE'),
+  ('xlsxwriter',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\xlsxwriter\\__init__.py',
+   'PYMODULE'),
+  ('xlsxwriter.app',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\xlsxwriter\\app.py',
+   'PYMODULE'),
+  ('xlsxwriter.chart',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\xlsxwriter\\chart.py',
+   'PYMODULE'),
+  ('xlsxwriter.chart_area',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\xlsxwriter\\chart_area.py',
+   'PYMODULE'),
+  ('xlsxwriter.chart_bar',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\xlsxwriter\\chart_bar.py',
+   'PYMODULE'),
+  ('xlsxwriter.chart_column',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\xlsxwriter\\chart_column.py',
+   'PYMODULE'),
+  ('xlsxwriter.chart_doughnut',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\xlsxwriter\\chart_doughnut.py',
+   'PYMODULE'),
+  ('xlsxwriter.chart_line',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\xlsxwriter\\chart_line.py',
+   'PYMODULE'),
+  ('xlsxwriter.chart_pie',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\xlsxwriter\\chart_pie.py',
+   'PYMODULE'),
+  ('xlsxwriter.chart_radar',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\xlsxwriter\\chart_radar.py',
+   'PYMODULE'),
+  ('xlsxwriter.chart_scatter',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\xlsxwriter\\chart_scatter.py',
+   'PYMODULE'),
+  ('xlsxwriter.chart_stock',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\xlsxwriter\\chart_stock.py',
+   'PYMODULE'),
+  ('xlsxwriter.chart_title',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\xlsxwriter\\chart_title.py',
+   'PYMODULE'),
+  ('xlsxwriter.chartsheet',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\xlsxwriter\\chartsheet.py',
+   'PYMODULE'),
+  ('xlsxwriter.color',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\xlsxwriter\\color.py',
+   'PYMODULE'),
+  ('xlsxwriter.comments',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\xlsxwriter\\comments.py',
+   'PYMODULE'),
+  ('xlsxwriter.contenttypes',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\xlsxwriter\\contenttypes.py',
+   'PYMODULE'),
+  ('xlsxwriter.core',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\xlsxwriter\\core.py',
+   'PYMODULE'),
+  ('xlsxwriter.custom',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\xlsxwriter\\custom.py',
+   'PYMODULE'),
+  ('xlsxwriter.drawing',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\xlsxwriter\\drawing.py',
+   'PYMODULE'),
+  ('xlsxwriter.exceptions',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\xlsxwriter\\exceptions.py',
+   'PYMODULE'),
+  ('xlsxwriter.feature_property_bag',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\xlsxwriter\\feature_property_bag.py',
+   'PYMODULE'),
+  ('xlsxwriter.format',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\xlsxwriter\\format.py',
+   'PYMODULE'),
+  ('xlsxwriter.image',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\xlsxwriter\\image.py',
+   'PYMODULE'),
+  ('xlsxwriter.metadata',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\xlsxwriter\\metadata.py',
+   'PYMODULE'),
+  ('xlsxwriter.packager',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\xlsxwriter\\packager.py',
+   'PYMODULE'),
+  ('xlsxwriter.relationships',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\xlsxwriter\\relationships.py',
+   'PYMODULE'),
+  ('xlsxwriter.rich_value',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\xlsxwriter\\rich_value.py',
+   'PYMODULE'),
+  ('xlsxwriter.rich_value_rel',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\xlsxwriter\\rich_value_rel.py',
+   'PYMODULE'),
+  ('xlsxwriter.rich_value_structure',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\xlsxwriter\\rich_value_structure.py',
+   'PYMODULE'),
+  ('xlsxwriter.rich_value_types',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\xlsxwriter\\rich_value_types.py',
+   'PYMODULE'),
+  ('xlsxwriter.shape',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\xlsxwriter\\shape.py',
+   'PYMODULE'),
+  ('xlsxwriter.sharedstrings',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\xlsxwriter\\sharedstrings.py',
+   'PYMODULE'),
+  ('xlsxwriter.styles',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\xlsxwriter\\styles.py',
+   'PYMODULE'),
+  ('xlsxwriter.table',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\xlsxwriter\\table.py',
+   'PYMODULE'),
+  ('xlsxwriter.theme',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\xlsxwriter\\theme.py',
+   'PYMODULE'),
+  ('xlsxwriter.url',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\xlsxwriter\\url.py',
+   'PYMODULE'),
+  ('xlsxwriter.utility',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\xlsxwriter\\utility.py',
+   'PYMODULE'),
+  ('xlsxwriter.vml',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\xlsxwriter\\vml.py',
+   'PYMODULE'),
+  ('xlsxwriter.workbook',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\xlsxwriter\\workbook.py',
+   'PYMODULE'),
+  ('xlsxwriter.worksheet',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\xlsxwriter\\worksheet.py',
+   'PYMODULE'),
+  ('xlsxwriter.xmlwriter',
+   'C:\\Users\\ROYAL  '
+   'COMPUTERS\\AppData\\Roaming\\Python\\Python314\\site-packages\\xlsxwriter\\xmlwriter.py',
+   'PYMODULE'),
+  ('xml', 'C:\\Python314\\Lib\\xml\\__init__.py', 'PYMODULE'),
+  ('xml.dom', 'C:\\Python314\\Lib\\xml\\dom\\__init__.py', 'PYMODULE'),
+  ('xml.dom.NodeFilter',
+   'C:\\Python314\\Lib\\xml\\dom\\NodeFilter.py',
+   'PYMODULE'),
+  ('xml.dom.domreg', 'C:\\Python314\\Lib\\xml\\dom\\domreg.py', 'PYMODULE'),
+  ('xml.dom.expatbuilder',
+   'C:\\Python314\\Lib\\xml\\dom\\expatbuilder.py',
+   'PYMODULE'),
+  ('xml.dom.minicompat',
+   'C:\\Python314\\Lib\\xml\\dom\\minicompat.py',
+   'PYMODULE'),
+  ('xml.dom.minidom', 'C:\\Python314\\Lib\\xml\\dom\\minidom.py', 'PYMODULE'),
+  ('xml.dom.pulldom', 'C:\\Python314\\Lib\\xml\\dom\\pulldom.py', 'PYMODULE'),
+  ('xml.dom.xmlbuilder',
+   'C:\\Python314\\Lib\\xml\\dom\\xmlbuilder.py',
+   'PYMODULE'),
+  ('xml.etree', 'C:\\Python314\\Lib\\xml\\etree\\__init__.py', 'PYMODULE'),
+  ('xml.etree.ElementInclude',
+   'C:\\Python314\\Lib\\xml\\etree\\ElementInclude.py',
+   'PYMODULE'),
+  ('xml.etree.ElementPath',
+   'C:\\Python314\\Lib\\xml\\etree\\ElementPath.py',
+   'PYMODULE'),
+  ('xml.etree.ElementTree',
+   'C:\\Python314\\Lib\\xml\\etree\\ElementTree.py',
+   'PYMODULE'),
+  ('xml.etree.cElementTree',
+   'C:\\Python314\\Lib\\xml\\etree\\cElementTree.py',
+   'PYMODULE'),
+  ('xml.parsers', 'C:\\Python314\\Lib\\xml\\parsers\\__init__.py', 'PYMODULE'),
+  ('xml.parsers.expat',
+   'C:\\Python314\\Lib\\xml\\parsers\\expat.py',
+   'PYMODULE'),
+  ('xml.sax', 'C:\\Python314\\Lib\\xml\\sax\\__init__.py', 'PYMODULE'),
+  ('xml.sax._exceptions',
+   'C:\\Python314\\Lib\\xml\\sax\\_exceptions.py',
+   'PYMODULE'),
+  ('xml.sax.expatreader',
+   'C:\\Python314\\Lib\\xml\\sax\\expatreader.py',
+   'PYMODULE'),
+  ('xml.sax.handler', 'C:\\Python314\\Lib\\xml\\sax\\handler.py', 'PYMODULE'),
+  ('xml.sax.saxutils', 'C:\\Python314\\Lib\\xml\\sax\\saxutils.py', 'PYMODULE'),
+  ('xml.sax.xmlreader',
+   'C:\\Python314\\Lib\\xml\\sax\\xmlreader.py',
+   'PYMODULE'),
+  ('xmlrpc', 'C:\\Python314\\Lib\\xmlrpc\\__init__.py', 'PYMODULE'),
+  ('xmlrpc.client', 'C:\\Python314\\Lib\\xmlrpc\\client.py', 'PYMODULE'),
+  ('xmlrpc.server', 'C:\\Python314\\Lib\\xmlrpc\\server.py', 'PYMODULE'),
+  ('zipfile', 'C:\\Python314\\Lib\\zipfile\\__init__.py', 'PYMODULE'),
+  ('zipfile._path',
+   'C:\\Python314\\Lib\\zipfile\\_path\\__init__.py',
+   'PYMODULE'),
+  ('zipfile._path.glob',
+   'C:\\Python314\\Lib\\zipfile\\_path\\glob.py',
+   'PYMODULE'),
+  ('zipimport', 'C:\\Python314\\Lib\\zipimport.py', 'PYMODULE')])
